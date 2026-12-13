@@ -31,6 +31,7 @@
 | [DR-0021](0021-read-api-contract.md) | Accepted | 2026-09-07 | Architecture | 読み取りAPIのBearer認証と周辺検索の最小契約 | #313、#312、#314 | [#321](https://github.com/kohei321dev/spot-diggz/pull/321) | DR-0022（地域・営業時間状態の具体化） |
 | [DR-0022](0022-domestic-catalog-quality.md) | Accepted | 2026-09-07 | Specification | 国内の地域表現と営業時間の確認状態を分離する | #314、#312、#313、#318 | [#322](https://github.com/kohei321dev/spot-diggz/pull/322) | — |
 | [DR-0023](0023-bot-api-client.md) | Accepted | 2026-09-08 | Architecture | Bot共通の認証付き検索APIクライアントを先行実装する | #315、#312、#316 | [#323](https://github.com/kohei321dev/spot-diggz/pull/323) | — |
+| [DR-0024](0024-curated-instagram-hashtags.md) | Proposed | 2026-12-13 | Specification | 手動選定ハッシュタグの施設補助情報としての保持 | Incomplete | Incomplete | — |
 
 ## Supersession map
 
@@ -51,6 +52,8 @@ DR-0021はDR-0019の読み取りAPI認証方式、DR-0020のAPI数値/応答/場
 DR-0022はADR-0011の5府県validator制約と、DR-0021の後続事項である地域表現・streetの営業時間未定義表現を具体化します。47都道府県の受理と実収録範囲、営業時間非該当と不明、周辺検索と即時滑走判定を分離し、確認責任と公開前gateを定めます。実施設の追加・確認日時の変更・公開は含めません。
 
 DR-0023は既存判断を置換せず、DR-0019/DR-0021のBot→HTTP API利用を共通部品として具体化します。メンション文法・受信・owner限定配送・非同期実行・外部設定は含めません。
+
+DR-0024（提案中）はADR-0013のDecision 7のうちハッシュタグ収集禁止のみを部分置換し、手動選定タグの保持を許可します。投稿・フィード・画像・動画・埋込・スクレイピング・OGP取得・SNS API収集の禁止、telemetry禁止は維持します。承認まで0013の禁止が有効です。
 
 ## When to write
 
