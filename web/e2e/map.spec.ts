@@ -127,6 +127,19 @@ test("調査情報は目安と分かり、未確認の項目は公式サイト�
   await expect(sheet.getByText("料金 公式サイトで確認")).toBeVisible();
 });
 
+test("問い合わせと施設の依頼フォームを開ける", async ({ page }) => {
+  await cards(page).first().click();
+  const sheet = page.getByRole("dialog", { name: "スポット詳細" });
+  await expect(sheet.getByRole("link", { name: "修正を依頼" })).toHaveAttribute("href", /OSK-F001/);
+  await expect(sheet.getByRole("link", { name: "削除を依頼" })).toHaveAttribute("href", /OSK-F001/);
+  await sheet.getByRole("button", { name: "閉じる" }).click();
+  await page.locator(".tab", { hasText: "案内" }).click();
+  for (const name of ["載っていないスケートパークを知らせる", "質問・不具合・お問い合わせ"]) {
+    await expect(page.getByRole("link", { name })).toHaveAttribute("href", /docs\.google\.com\/forms/);
+  }
+  expect(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)).toBe(false);
+});
+
 test("セキュリティヘッダーを返す", async ({ request }) => {
   const headers = (await request.get("/")).headers();
   expect(headers["x-content-type-options"]).toBe("nosniff");

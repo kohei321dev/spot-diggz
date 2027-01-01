@@ -3,6 +3,7 @@
 import { useState } from "react";
 import type { Spot } from "@/data/spots";
 import { closureNotes, prefectures, useLabel } from "@/data/spots";
+import { spotRequestUrl } from "@/lib/contact";
 import { freshness } from "@/lib/freshness";
 import type { Origin } from "@/lib/geo";
 import { searchPlace } from "@/lib/place";
@@ -128,6 +129,15 @@ export function SpotSheet({
             閉じる
           </button>
         </div>
+        <p className="report">
+          情報が違うとき:{" "}
+          <a href={spotRequestUrl("fix", spot)} target="_blank" rel="noopener noreferrer">
+            修正を依頼
+          </a>
+          <a href={spotRequestUrl("remove", spot)} target="_blank" rel="noopener noreferrer">
+            削除を依頼
+          </a>
+        </p>
       </div>
     </>
   );

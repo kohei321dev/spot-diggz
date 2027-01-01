@@ -5,6 +5,7 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { plans } from "@/data/preview";
 import { spots } from "@/data/spots";
 import type { Spot } from "@/data/spots";
+import { contactUrl, newSpotUrl } from "@/lib/contact";
 import { distanceKm, formatKm } from "@/lib/geo";
 import type { Origin } from "@/lib/geo";
 import { normalize } from "@/lib/text";
@@ -347,7 +348,17 @@ export default function Home() {
                 現在地は距離の計算にだけ使い、送信も保存もしません。出発地に入力した地名は、場所を調べるために国土地理院の住所検索へ送信します。お気に入りはこの端末のブラウザにだけ保存します。地図の画像は
                 OpenStreetMap から読み込みます。
               </p>
+              <p>
+                問い合わせと依頼には Google
+                フォームを使います。施設詳細から開くと、施設名と施設IDが入力された状態になります。
+              </p>
             </div>
+            <a className="menu-row" href={newSpotUrl} target="_blank" rel="noopener noreferrer">
+              載っていないスケートパークを知らせる
+            </a>
+            <a className="menu-row" href={contactUrl} target="_blank" rel="noopener noreferrer">
+              質問・不具合・お問い合わせ
+            </a>
             {preview && (
               <>
                 <p className="sub">以下は未実装の試作です</p>

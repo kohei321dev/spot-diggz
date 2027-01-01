@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import test from "node:test";
+import { newSpotUrl, spotRequestUrl } from "../src/lib/contact.ts";
 import { freshness } from "../src/lib/freshness.ts";
 import { distanceKm, formatKm } from "../src/lib/geo.ts";
 import { interpretPlaces } from "../src/lib/place.ts";
@@ -71,4 +72,17 @@ test("場所: 0件、異常な応答、範囲外の座標", () => {
   assert.deepEqual(interpretPlaces("大津市", [null, {}, place("滋賀県大津市", 35.01, 135.85)]), {
     kind: "none",
   });
+});
+
+test("問い合わせ: 施設名とIDを入力済みにし、記号があっても壊れない", () => {
+  const spot = { id: "SV-27-02", name: "Hasco Skatepark & Skateshop" };
+  const fix = new URL(spotRequestUrl("fix", spot)).searchParams;
+  assert.equal(fix.get("entry.1166975139"), "登録されている情報を修正してほしい");
+  assert.equal(fix.get("entry.790678984"), spot.name);
+  assert.equal(fix.get("entry.1439766334"), spot.id);
+  const remove = new URL(spotRequestUrl("remove", spot)).searchParams;
+  assert.equal(remove.get("entry.1166975139"), "登録されている施設を削除してほしい");
+  assert.equal(remove.get("entry.1487135833"), spot.name);
+  assert.equal(remove.get("entry.606154513"), spot.id);
+  assert.match(newSpotUrl, /^https:\/\/docs\.google\.com\/forms\//);
 });
