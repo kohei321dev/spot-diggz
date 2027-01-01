@@ -1,0 +1,33 @@
+{
+  "name": "spot-diggz-web",
+  "version": "0.0.0",
+  "private": true,
+  "description": "spot-diggz web UI",
+  "scripts": {
+    "data": "node scripts/build-spots.mjs",
+    "predev": "npm run data",
+    "dev": "next dev",
+    "prebuild": "npm run data",
+    "build": "next build",
+    "start": "next start",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"test/*.test.mjs\"",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "leaflet": "1.9.4",
+    "next": "16.5.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.60.0",
+    "@types/leaflet": "1.9.12",
+    "@types/node": "22.10.0",
+    "@types/react": "19.0.0",
+    "@types/react-dom": "19.0.0",
+    "typescript": "5.7.2"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}
