@@ -4,15 +4,10 @@
 
 このディレクトリは、Product、Requirement、Specification、Architecture、Security、Process、Operationに関する恒久的な判断理由を管理します。
 
-> 2026-12-14の方針転換に伴い、DR-0001〜DR-0024は[`../archive/2026-12-bot-api-era/decisions/`](../archive/2026-12-bot-api-era/README.md)へ移動した。ID、日付、status、本文、置換関係は保持し、番号は振り直さない。新しいDecision Recordは `DR-0025` から採番する。
+DR-0001〜DR-0024 は旧方針の記録で、方針転換に伴い削除した。必要なときは Git の履歴で確認する。番号は再利用せず、次は `DR-0026` から採番する。書式は [TEMPLATE.md](TEMPLATE.md) を使う。
 
 ## Index
 
-現行のDecision Recordはまだない。新方向の判断が確定したら本表へ追加する。
-
-| ID | Status | Date | Type | Title | Issue | Pull Request | Superseded by |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-
-## Supersession map
-
-旧方向の置換関係はアーカイブ側の各DR本文を参照する。
+| ID | Status | Date | Title |
+| --- | --- | --- | --- |
+| [DR-0025](0025-web-ui-product-direction.md) | Accepted | 2027-01-01 | Web UIを提供の中心にする |

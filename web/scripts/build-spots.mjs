@@ -45,8 +45,12 @@ const label = (table, key, id) => {
   return table[key];
 };
 
-const hoursText = (facility) =>
-  (facility.hours ?? [])
+const hoursText = (facility) => {
+  // 営業時間が非該当・不明の施設は、空欄のまま表示せず対応を促す
+  if (!facility.hours?.length) {
+    throw new Error(`${facility.facilityId}: 営業時間がない施設の表示は未対応です`);
+  }
+  return facility.hours
     .map((entry) => {
       const day = label(days, entry.day, facility.facilityId);
       if (entry.closed) return `${day}休み`;
@@ -54,6 +58,7 @@ const hoursText = (facility) =>
       return `${day} ${entry.opens}〜${entry.closes}`;
     })
     .join("、");
+};
 
 const { facilities } = JSON.parse(await readFile(source, "utf8"));
 

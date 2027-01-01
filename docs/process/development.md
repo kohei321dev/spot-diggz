@@ -43,8 +43,6 @@ Evidence: 利用者反応、test結果、計測値
 - Review: 実際に動くUI/APIと利用者flowを確認し、期待した証拠を記録する。
 - Retrospective: 継続すること、問題、次に試すことを短く残す。
 
-初期Sprint案は現行計画ではないため[`../archive/initial-sprint-plan.md`](../archive/initial-sprint-plan.md)へ移しました。
-
 ## Definition of Ready
 
 - 対象user、解決する問題、期待する成果がIssueまたはProductにある。
