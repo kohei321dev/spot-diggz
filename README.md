@@ -22,6 +22,7 @@ http://localhost:3000 を開く。使える機能とテストは [web/README.md]
 | --- | --- |
 | `web/` | Web サイト（Next.js） |
 | `data/facilities.json` | 掲載する施設の正本。5府県31施設、確認日は 2026-07-19 |
+| `data/survey-facilities.json` | 全国調査で見つけた63施設。位置は住所からの目安で、料金や時間は裏付けが取れたものだけ載せる |
 | `data/facility-candidates.json` | 情報が足りず、掲載を保留している施設 |
 | `internal/facility/` | 施設データの形式と鮮度の検査（Go） |
 | `cmd/catalogcheck/` | 施設情報の確認期限を調べる |
