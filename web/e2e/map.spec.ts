@@ -117,6 +117,16 @@ test("詳細に確認日と公式リンクを出し、お気に入りを保存�
   await expect(page.locator(".card")).toHaveCount(1);
 });
 
+test("調査情報は目安と分かり、未確認の項目は公式サイトへ案内する", async ({ page }) => {
+  await page.getByLabel("施設を検索").fill("美里公園");
+  await expect(cards(page)).toHaveCount(1);
+  await cards(page).first().click();
+  const sheet = page.getByRole("dialog", { name: "スポット詳細" });
+  await expect(sheet.getByText("調査情報", { exact: true })).toBeVisible();
+  await expect(sheet.getByText("地図の位置は住所からの目安")).toBeVisible();
+  await expect(sheet.getByText("料金 公式サイトで確認")).toBeVisible();
+});
+
 test("セキュリティヘッダーを返す", async ({ request }) => {
   const headers = (await request.get("/")).headers();
   expect(headers["x-content-type-options"]).toBe("nosniff");

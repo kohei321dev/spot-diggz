@@ -13,6 +13,8 @@ export function Scrim({ onClose, className = "" }: { onClose: () => void; classN
   return <div className={`scrim ${className}`} onClick={onClose} aria-hidden />;
 }
 
+const unknown = "公式サイトで確認";
+
 const freshnessNote = {
   fresh: "行く前に公式サイトで最新情報を確認してください。",
   stale: "営業時間や料金は確認から30日を過ぎています。変わっている可能性があるため、必ず公式サイトで確認してください。",
@@ -52,25 +54,32 @@ export function SpotSheet({
           {distance && ` · ${distance}`}
         </p>
         <p>
-          <span className={spot.use === "regular" ? "tag" : "tag hot"}>{useLabel[spot.use]}</span>
+          {spot.survey ? (
+            <span className="tag hot">調査情報</span>
+          ) : (
+            <span className={spot.use === "regular" ? "tag" : "tag hot"}>{useLabel[spot.use]}</span>
+          )}
           {spot.beginnerOk && <span className="tag">初心者OK</span>}
         </p>
         <p className={`notice is-${state}`}>
           確認日 {spot.dynamicCheckedAt.slice(0, 10).replaceAll("-", "/")}。{freshnessNote[state]}
+          {spot.survey && "地図の位置は住所からの目安で、実際の入口とずれることがあります。"}
         </p>
         <p className="kv">
-          時間 <b>{spot.hours}</b>
+          時間 <b>{spot.hours || unknown}</b>
           {spot.hoursEstimated && "（目安）"}
         </p>
         <p className="kv">
-          料金 <b>{spot.price}</b>
+          料金 <b>{spot.price || unknown}</b>
         </p>
         <p className="kv">
-          受付 <b>{spot.reservation}</b>
+          受付 <b>{spot.reservation || unknown}</b>
         </p>
-        <p className="kv">
-          設備 <b>{spot.features.join(" · ")}</b>
-        </p>
+        {spot.features.length > 0 && (
+          <p className="kv">
+            設備 <b>{spot.features.join(" · ")}</b>
+          </p>
+        )}
         {spot.parking && (
           <p className="kv">
             駐車場 <b>{spot.parking}</b>
@@ -86,12 +95,16 @@ export function SpotSheet({
             </ul>
           </>
         )}
-        <h3>ルール</h3>
-        <ul className="rule-list">
-          {spot.rules.map((r) => (
-            <li key={r}>{r}</li>
-          ))}
-        </ul>
+        {spot.rules.length > 0 && (
+          <>
+            <h3>ルール</h3>
+            <ul className="rule-list">
+              {spot.rules.map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ul>
+          </>
+        )}
         {onPlan && (
           <div className="btn-row">
             <button className="btn" onClick={onPlan}>

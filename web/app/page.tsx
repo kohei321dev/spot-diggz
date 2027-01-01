@@ -233,7 +233,7 @@ export default function Home() {
                       {s.municipality}
                       {origin && ` · ${distanceOf(s)}`}
                     </p>
-                    <p className="now">{s.price}</p>
+                    <p className="now">{s.price || "料金は公式サイトで確認"}</p>
                   </button>
                 ))}
                 {visible.length === 0 && (
