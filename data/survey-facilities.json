@@ -11,7 +11,7 @@
       "indoor": false,
       "beginnerFriendly": null,
       "hours": "4月 8:00～18:00、5月～8月 8:00～19:00、9月～10月 8:00～18:00（ドームカレンダーにより変動。雨天時は利用不可）",
-      "closedDays": null,
+      "closedDays": "冬期休場（2026年シーズンは2026年10月末で終了。次は2027年5月頃の予定）。開放日はドームカレンダーで確認",
       "price": "無料",
       "reservation": null,
       "sections": [
@@ -22,15 +22,19 @@
         "パイプレール"
       ],
       "rules": [
-        "ヘルメット着用推奨（小学生は着用必須）",
-        "スケートボードのほかBMX・MTB・ローラースケート等も利用可",
-        "ドーム2Fテラス南側（屋外）のエリア"
+        "小学生以下はヘルメット着用必須（中学生以上もヘルメット・プロテクター推奨）",
+        "スケートボードのほかBMX・MTB・ローラースケート等も利用可（電動の乗り物は不可）",
+        "エリア外での走行禁止",
+        "雨天時や路面が濡れている・凍っている場合の走行禁止",
+        "喫煙・飲酒・火気の使用禁止",
+        "照明なし。日照時間により早く終了する場合あり"
       ],
       "notices": [
         "2026年シーズンは2026年10月下旬で終了し、次シーズンは2027年5月頃開始予定（公式ページ）"
       ],
       "sourceUrl": "https://www.sapporo-dome.co.jp/facility/enjoy/skateboard/",
-      "checkedAt": "2027-01-01T19:52:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-01-03",
@@ -44,7 +48,7 @@
       "beginnerFriendly": null,
       "hours": "4月1日～11月30日 9:00～21:00",
       "closedDays": "12月1日～3月31日（冬季休場）",
-      "price": null,
+      "price": "無料（2022年度ごろの資料による）",
       "reservation": "予約不要（入口のQRコードを読み取り利用登録を行う）",
       "sections": [
         "クォーターパイプ",
@@ -56,13 +60,16 @@
         "ストレートグラインドレール"
       ],
       "rules": [
-        "ヘルメット・プロテクター等を必ず着用（ストリートバスケット広場を除く）",
+        "ヘルメット・プロテクター等を必ず着用（ストリートバスケットを除く）",
         "施設内の飲酒・喫煙禁止",
-        "備付けセクションの移用・持ち込み禁止"
+        "セクション等の遊具は備付けのものを利用し、持ち込み禁止",
+        "ごみは持ち帰る",
+        "駐車場なし（道路等への駐車禁止）"
       ],
       "notices": [],
       "sourceUrl": "https://www.city.kushiro.lg.jp/sangyou/umisora/1006541/1006572/1006573.html",
-      "checkedAt": "2027-01-01T19:52:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-01-04",
@@ -74,10 +81,10 @@
       "longitude": 141.593414,
       "indoor": false,
       "beginnerFriendly": true,
-      "hours": null,
+      "hours": "9:30～20:30",
       "closedDays": "11月1日～4月19日（積雪等の状況による。クローズ期間も可能な限り開放）",
-      "price": null,
-      "reservation": "予約不要（自由使用）",
+      "price": "無料（2022年度ごろの資料による）",
+      "reservation": "自由使用の公園施設",
       "sections": [
         "バンク",
         "クォーターランプ",
@@ -89,7 +96,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.city.murakami.lg.jp/uploaded/life/92319_221346_misc.pdf",
-      "checkedAt": "2027-01-01T19:52:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-07-01",
@@ -101,9 +109,9 @@
       "longitude": 140.415985,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "4〜5月・9〜11月 9:00〜17:00、6〜8月 9:00〜19:00。12〜3月は公式サイトで要確認",
       "closedDays": null,
-      "price": null,
+      "price": "個人使用 1人1回 一般200円・高校生以下100円、専用使用 1時間 一般400円・高校生以下200円",
       "reservation": null,
       "sections": [
         "コンクリート一体型パーク（30メートル×40メートル）"
@@ -113,7 +121,8 @@
         "コンクリート一体型パーク（30メートル×40メートル）。運営は公益財団法人福島市スポーツ振興公社"
       ],
       "sourceUrl": "https://www.sportspc.jp/?page_id=63",
-      "checkedAt": "2027-01-01T19:51:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-08-01",
@@ -125,15 +134,16 @@
       "longitude": 140.715256,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": "9:00-21:00",
+      "hours": "施設全体の利用時間は9:00〜21:00。スケートボード場の時間は要確認",
       "closedDays": "月曜日（国民の祝日等で休日の時は翌日）、年末年始（12月29日から1月3日）",
       "price": null,
-      "reservation": "いばらき公共施設予約システム、窓口・電話で予約",
+      "reservation": null,
       "sections": [],
       "rules": [],
       "notices": [],
       "sourceUrl": "https://sports.pref.ibaraki.jp/facility/facility-6084/",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-08-02",
@@ -146,8 +156,8 @@
       "indoor": true,
       "beginnerFriendly": true,
       "hours": "平日12:00-21:00、土曜10:30-21:00、日曜・祝日10:30-20:00",
-      "closedDays": null,
-      "price": null,
+      "closedDays": "12月31日、1月1日",
+      "price": "1日 平日 一般700円・高校生以下500円、土日祝 一般1,100円・高校生以下850円。月額 市内 一般7,040円・高校生以下5,060円、市外 一般9,350円・高校生以下6,600円（2021年の市広報による。最新の料金は要確認）",
       "reservation": null,
       "sections": [
         "パークゾーン（ボウル）",
@@ -159,7 +169,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://sports.pref.ibaraki.jp/facility/facility-3021/",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-08-03",
@@ -171,7 +182,7 @@
       "longitude": 140.016464,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": "4月から11月 8:30-21:00、12月から3月 8:30-17:00",
+      "hours": "施設全体の利用時間は4〜11月 8:30〜21:00、12〜3月 8:30〜17:00。スケートボード場の時間は要確認",
       "closedDays": "毎月第1水曜日（祝日と重なる場合は翌日）、年末年始（12月31日から1月1日）",
       "price": null,
       "reservation": null,
@@ -182,7 +193,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://sports.pref.ibaraki.jp/facility/facility-3092/",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-08-04",
@@ -202,7 +214,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://sports.pref.ibaraki.jp/facility/facility-6283/",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-10-01",
@@ -229,7 +242,15 @@
         "2025年1月11日オープン（市ページ）"
       ],
       "sourceUrl": "https://www.city.midori.gunma.jp/shisetsu/1001688/1006455.html",
-      "checkedAt": "2027-01-01T19:18:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-21",
+          "end": "2027-01-21",
+          "reason": "休場"
+        }
+      ]
     },
     {
       "id": "SV-11-01",
@@ -241,18 +262,22 @@
       "longitude": 139.469131,
       "indoor": false,
       "beginnerFriendly": true,
-      "hours": null,
+      "hours": "早朝・夜間は利用不可（具体的な時間は記載なし）",
       "closedDays": null,
       "price": null,
       "reservation": null,
       "sections": [],
-      "rules": [],
+      "rules": [
+        "利用できるのはスケートボード、インラインスケート、BMX",
+        "早朝・夜間は利用不可"
+      ],
       "notices": [
         "2026年5月31日9時30分オープン",
         "早朝・夜間の利用は不可"
       ],
       "sourceUrl": "https://www.pref.saitama.lg.jp/a1105/news/news2026053101.html",
-      "checkedAt": "2027-01-01T19:23:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-11-02",
@@ -264,20 +289,25 @@
       "longitude": 139.712921,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "4月～9月 10:00～18:00、10月～3月 10:00～16:00",
       "closedDays": "12月29日〜1月3日、雨天時",
       "price": null,
       "reservation": null,
       "sections": [],
       "rules": [
         "スケートボードとインラインスケートのみ利用可",
-        "土曜午前はキッズ優先"
+        "土曜午前は中学生以下優先",
+        "公園との往復で路上を滑走することは厳禁",
+        "大声・騒音など近隣の迷惑になる行為は禁止",
+        "禁酒・禁煙（喫煙場所を除く）",
+        "ルールやマナーが守られない場合は公園を閉鎖"
       ],
       "notices": [
         "面積464㎡"
       ],
       "sourceUrl": "http://www.k-ryokuchi.com/kouen/sk8park.html",
-      "checkedAt": "2027-01-01T19:23:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-11-03",
@@ -289,15 +319,41 @@
       "longitude": 139.860458,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "4月～9月 9:00～17:00、10月～3月 9:00～16:00",
       "closedDays": null,
-      "price": null,
-      "reservation": null,
+      "price": "1日 市内200円・市外400円（高校生以下は半額。市内は三郷・草加・越谷・八潮・吉川・松伏に在住・在勤・在学）",
+      "reservation": "管理事務室で受付し、券売機で利用券を購入（現金のみ）。先着順、同時利用30人まで",
       "sections": [],
-      "rules": [],
+      "rules": [
+        "ヘルメット必須（受付で渡されるゴムバンドを着ける）",
+        "利用できるのはスケートボード、インラインスケート、ローラースケート、BMX",
+        "BMXは樹脂製のペダル・ペグなどの条件あり",
+        "用具・防具の貸出なし。ジャンプ台などの持ち込み禁止",
+        "ゴムバンドを返却した後の再入園は不可"
+      ],
       "notices": [],
       "sourceUrl": "https://www.misato-hall.com/2125.htm",
-      "checkedAt": "2027-01-01T19:23:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-10",
+          "end": "2027-01-10",
+          "reason": "午前は利用不可"
+        },
+        {
+          "type": "one_time",
+          "start": "2027-01-18",
+          "end": "2027-01-18",
+          "reason": "終日利用不可"
+        },
+        {
+          "type": "one_time",
+          "start": "2027-02-12",
+          "end": "2027-03-26",
+          "reason": "終日利用不可（大会と照明塔工事の予定）"
+        }
+      ]
     },
     {
       "id": "SV-11-04",
@@ -309,10 +365,10 @@
       "longitude": 139.550629,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
-      "closedDays": null,
-      "price": null,
-      "reservation": "利用者登録制（利用カードを発行し、年度ごとに更新）",
+      "hours": "4月～9月 8:00～18:00（受付17:00まで）、10月～3月 8:00～16:00（受付15:00まで）。天候により変更あり",
+      "closedDays": "天候不良時、施設メンテナンス時、コンディション不良時は利用不可（定休日の記載なし）",
+      "price": "一般400円、中学生以下200円（鴻巣市在住・在勤、北本市・桶川市在住以外は一般800円、中学生以下400円）",
+      "reservation": "利用者登録制（身分証明書を持参し管理事務所で手続き。中学生以下は親権者の同意が必要で一緒に来所。利用カードは年度ごとに更新）",
       "sections": [
         "ボウル",
         "バンク",
@@ -321,12 +377,17 @@
         "レール"
       ],
       "rules": [
-        "ヘルメット着用必須",
-        "スケートボードとインラインスケートのみ利用可"
+        "ヘルメット着用必須。中学生以下は肘当て・膝当てなどの防具も必須",
+        "小学生以下は成人の保護責任者の同伴が必要",
+        "入場時に利用カードと身分証明書を提示",
+        "スケートボードとインラインスケートのみ利用可",
+        "用具・防具の貸出なし。施設・用具の移動や持ち込み禁止",
+        "スケートパーク内での撮影・飲酒禁止"
       ],
       "notices": [],
       "sourceUrl": "https://www.city.kounosu.saitama.jp/uploaded/attachment/3369.pdf",
-      "checkedAt": "2027-01-01T19:23:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-11-05",
@@ -346,7 +407,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://nem-shiteikanri.jp/shisetsu/menuma/undo_koen/",
-      "checkedAt": "2027-01-01T19:23:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-11-06",
@@ -357,12 +419,14 @@
       "latitude": 35.901207,
       "longitude": 139.703156,
       "indoor": false,
-      "beginnerFriendly": null,
+      "beginnerFriendly": true,
       "hours": "土曜・日曜・祝日 9:00〜17:00",
-      "closedDays": null,
+      "closedDays": "雨天等で安全を確保できない場合や、体験イベントで使用する場合は利用不可のことあり",
       "price": "無料",
       "reservation": null,
-      "sections": [],
+      "sections": [
+        "傾斜等のないフラットエリア（小学校プールの底面を利用。セクションなし）"
+      ],
       "rules": [
         "3歳以上利用可",
         "小学3年生以下は保護者同伴",
@@ -373,7 +437,8 @@
         "レンタルなし、駐車場なし"
       ],
       "sourceUrl": "https://www.city.saitama.lg.jp/006/014/008/003/012/012/p113651.html",
-      "checkedAt": "2027-01-01T19:23:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-12-01",
@@ -395,7 +460,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.pref.chiba.lg.jp/shousupo/new-sports/skateboarding-field.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-12-02",
@@ -407,7 +473,7 @@
       "longitude": 139.916855,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "9:00～17:00（6月～9月は19:00まで）",
       "closedDays": "年末年始及び保守点検時等",
       "price": "無料",
       "reservation": null,
@@ -417,7 +483,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.pref.chiba.lg.jp/shousupo/new-sports/skateboarding-field.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-12-03",
@@ -429,15 +496,18 @@
       "longitude": 140.111053,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "3月～4月・9月～10月 9:00～18:00、5月～8月 9:00～19:00、11月～2月 9:00～16:00",
       "closedDays": "月曜日（休日の場合は翌平日）、年末年始（12月28日から1月4日）",
       "price": "無料",
       "reservation": null,
       "sections": [],
-      "rules": [],
+      "rules": [
+        "利用できるのはスケートボード、BMX"
+      ],
       "notices": [],
       "sourceUrl": "https://www.pref.chiba.lg.jp/shousupo/new-sports/skateboarding-field.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-12-04",
@@ -454,10 +524,13 @@
       "price": "無料",
       "reservation": null,
       "sections": [],
-      "rules": [],
+      "rules": [
+        "利用できるのはスケートボード、ローラースケート、3on3"
+      ],
       "notices": [],
       "sourceUrl": "https://www.pref.chiba.lg.jp/shousupo/new-sports/skateboarding-field.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-12-05",
@@ -474,10 +547,13 @@
       "price": "無料",
       "reservation": "随時、体育館窓口でヘルメット持参を確認後に受付",
       "sections": [],
-      "rules": [],
+      "rules": [
+        "ヘルメットの持参が必要（体育館窓口で確認）"
+      ],
       "notices": [],
       "sourceUrl": "https://www.pref.chiba.lg.jp/shousupo/new-sports/skateboarding-field.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-12-06",
@@ -489,9 +565,9 @@
       "longitude": 139.925415,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "2月～5月・9月～10月 9:00～17:00、6月～8月 9:00～18:00、11月～1月 9:00～16:00",
       "closedDays": "年末年始（12月29日から1月4日）、毎月第4月曜日（祝日の場合は翌日）",
-      "price": null,
+      "price": "無料",
       "reservation": null,
       "sections": [
         "マニュアルパッド",
@@ -503,7 +579,15 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.city.matsudo.chiba.jp/shisetsu-guide/sports/unndoukouen.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-07",
+          "end": "2027-01-10",
+          "reason": "マラソン大会のため10日の大会終了まで閉鎖。閉鎖の開始日は要確認"
+        }
+      ]
     },
     {
       "id": "SV-12-07",
@@ -520,10 +604,13 @@
       "price": "無料",
       "reservation": null,
       "sections": [],
-      "rules": [],
+      "rules": [
+        "利用可能競技はスケートボード、ローラースケート"
+      ],
       "notices": [],
       "sourceUrl": "https://www.pref.chiba.lg.jp/shousupo/new-sports/skateboarding-field.html",
-      "checkedAt": "2027-01-01T19:20:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-13-01",
@@ -538,7 +625,7 @@
       "hours": "10:00–19:30",
       "closedDays": "12月29日–1月3日",
       "price": null,
-      "reservation": "事前登録必須（堤通公園管理事務所で登録）",
+      "reservation": "事前登録必須。Webフォームで事前登録し、完了画面を堤通公園管理事務所で提示（休園日を除く10:00–19:00）。入場のつど、入口の二次元コードからWEB受付（スマートフォンがない場合は受付簿に記入）",
       "sections": [
         "フラットゾーン",
         "ステアバンク複合セクション",
@@ -557,7 +644,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.city.sumida.lg.jp/sisetu_info/kouen/kanren/sumidaskateboardpark.html",
-      "checkedAt": "2027-01-01T19:25:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-13-02",
@@ -570,8 +658,8 @@
       "indoor": null,
       "beginnerFriendly": null,
       "hours": "10:00–17:00（荒天時等は利用休止の場合あり）",
-      "closedDays": null,
-      "price": null,
+      "closedDays": "月ごとの休場日と年末年始の休場あり。公式サイトのニュースで確認",
+      "price": "無料",
       "reservation": null,
       "sections": [],
       "rules": [
@@ -580,7 +668,15 @@
       ],
       "notices": [],
       "sourceUrl": "https://yoyogi-cpark.com/",
-      "checkedAt": "2027-01-01T19:25:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2026-12-29",
+          "end": "2027-01-03",
+          "reason": "年末年始の休場"
+        }
+      ]
     },
     {
       "id": "SV-13-03",
@@ -597,10 +693,20 @@
       "price": null,
       "reservation": null,
       "sections": [],
-      "rules": [],
+      "rules": [
+        "駐車場は買い物客専用。パーク利用者は近隣の駐車場を利用"
+      ],
       "notices": [],
       "sourceUrl": "https://www.murasaki.co.jp/brand/ridelifemag-murasaki-sports/shop_key/murasaki-park-tachikawatachihi/40074",
-      "checkedAt": "2027-01-01T19:25:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-01",
+          "end": "2027-01-01",
+          "reason": "11:00〜19:00に変更"
+        }
+      ]
     },
     {
       "id": "SV-13-04",
@@ -615,7 +721,7 @@
       "hours": "平日13:00–20:00、土日祝10:00–20:00（土曜10:00–12:00は中学生以下専用）",
       "closedDays": "毎月15日（土日祝の場合は翌平日）、年末年始、臨時休場あり",
       "price": "無料",
-      "reservation": "受付で利用者カードの登録が必要",
+      "reservation": "受付で利用者カードに記入して入場。規約に同意して愛好者カードの発行を受けた人は、次回以降は受付でカードを提出するだけで入場可（自分のヘルメットを持つ人が対象）",
       "sections": [
         "アール",
         "バンク",
@@ -624,37 +730,24 @@
         "ハンドレール"
       ],
       "rules": [
-        "ヘルメット着用必須（無料貸出あり）"
+        "ヘルメット着用必須（貸出あり）",
+        "スケートボード・インラインスケート・BMXが利用可（用具の貸出なし）",
+        "18:00以降の中学生以下の利用は18歳以上の保護者の送迎が必要",
+        "ローラースケート・リップスティック・ブレイブボード・キックボードは利用不可",
+        "広場以外でのスケートボードは禁止",
+        "雷・強風・台風などの際や光化学スモッグ警報の発令中は利用中止"
       ],
       "notices": [],
       "sourceUrl": "https://www.musashino.or.jp/sports/1001550/1001572.html",
-      "checkedAt": "2027-01-01T19:25:00+09:00"
-    },
-    {
-      "id": "SV-13-05",
-      "name": "西東京いこいの森公園 スケート広場",
-      "prefecture": "東京都",
-      "municipality": "西東京市",
-      "address": "東京都西東京市緑町3-2-5",
-      "latitude": 35.740849,
-      "longitude": 139.54213,
-      "indoor": null,
-      "beginnerFriendly": null,
-      "hours": null,
-      "closedDays": "雨天時、毎月第2火曜日（祝日の場合は翌日）、12月29日–1月3日、市主催イベント開催時",
-      "price": null,
-      "reservation": "初回登録制。利用の都度パークセンターで受付（定員40名）",
-      "sections": [
-        "セクションスペース",
-        "スラローム・初心者スペース"
-      ],
-      "rules": [
-        "小学6年生以下は全エリアでヘルメット着用必須",
-        "セクションスペースは全員ヘルメット着用必須"
-      ],
-      "notices": [],
-      "sourceUrl": "http://nishitokyoparks.com/ikoinomori/",
-      "checkedAt": "2027-01-01T19:25:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-09",
+          "end": "2027-02-06",
+          "reason": "1/9・16・23・30、2/6の土曜は教室のため12:00から"
+        }
+      ]
     },
     {
       "id": "SV-13-06",
@@ -691,7 +784,8 @@
         "2026年4月1日開設（葛飾区の記事による）"
       ],
       "sourceUrl": "https://www.city.katsushika.lg.jp/information/kouho/1005537/1038297/1041512/1041513.html",
-      "checkedAt": "2027-01-01T19:25:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-14-01",
@@ -714,12 +808,16 @@
       ],
       "rules": [
         "利用中はリストバンドを着用する",
-        "ヘルメット・プロテクターの着用を強く推奨",
-        "広場以外での滑走は禁止"
+        "ヘルメット・プロテクターの着用を強く推奨（有料レンタルあり）",
+        "スケートボード・インラインスケート・キックボード・BMX等が利用可。ブレイブボード・リップスティックは不可",
+        "小さい子どもの利用は保護者の付き添い必須",
+        "ジャンプ台などの器具の持ち込み、営利目的の撮影・スクールは禁止",
+        "大雨・台風などの荒天時や補修工事の際は緊急閉鎖の場合あり"
       ],
       "notices": [],
       "sourceUrl": "https://www.city.yokohama.lg.jp/business/kyoso/public-facility/kaku-katsuyou/kankyo/park/keikakuhoukoku/jigyokeikakuhoukoku.files/0844_20250630.pdf",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-14-02",
@@ -739,7 +837,15 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://shimin-rinkai.jp/",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2026-12-29",
+          "end": "2027-01-03",
+          "reason": "公園が年末年始休館。スケートボードひろばが対象かは要確認"
+        }
+      ]
     },
     {
       "id": "SV-14-04",
@@ -751,18 +857,23 @@
       "longitude": 139.464111,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": "平日は月により10:00-17:00〜18:30、土日祝・長期休暇は2部制",
+      "hours": "平日: 4月・9月 10:00–18:00、5–8月 10:00–18:30、10月・3月 10:00–17:30、11–2月 10:00–17:00。土日祝・学校の長期休暇は2部制: 4月・9月 10:00–13:30／14:30–18:00、5–8月 10:00–13:45／14:45–18:30、10月・3月 10:00–13:15／14:15–17:30、11–2月 10:00–13:00／14:00–17:00",
       "closedDays": "毎月第1・第3月曜日（祝日の場合は翌火曜日）、12月31日-1月1日、その他施設点検等で臨時休園あり",
       "price": "1回券 一般（高校生以上）400円、小・中学生100円、未就学児無料",
       "reservation": null,
       "sections": [],
       "rules": [
-        "すべての利用者はヘルメット着用義務",
-        "未就学児は同伴者の付き添い必須"
+        "すべての利用者はヘルメット着用義務（有料レンタルあり）",
+        "未就学児は同伴者の付き添い必須（同伴者も有料）",
+        "スケートボード・BMX・インラインスケートが利用可",
+        "BMXのバーエンド・ペダル・ペグは樹脂製のみ。油圧系部品の装着は禁止",
+        "混雑状況により入場制限の場合あり",
+        "パーク内は禁酒・禁煙"
       ],
       "notices": [],
       "sourceUrl": "https://www.city.fujisawa.kanagawa.jp/kouen/kyoiku/leisure/koen/fujisawashi/skatepark/hugridepark_20240517.html",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-14-05",
@@ -775,20 +886,15 @@
       "indoor": false,
       "beginnerFriendly": null,
       "hours": null,
-      "closedDays": "管理事務所は12月29日-1月3日休業（公園自体の休場日は未確認）",
-      "price": null,
+      "closedDays": null,
+      "price": "無料（公園の利用料金なし。駐車場とBBQは有料）",
       "reservation": null,
-      "sections": [
-        "スケートボードエリア",
-        "ストリートセクション",
-        "ミニランプ"
-      ],
+      "sections": [],
       "rules": [],
-      "notices": [
-        "2025年8月1日から 園内BMXパークは定休日が平日（月-金、土日と連続しない祝日も休業）となり、営業は土日祝のみに変更。スケートボードエリアの時間は未確認"
-      ],
+      "notices": [],
       "sourceUrl": "https://www.pref.kanagawa.jp/osirase/0602/feelshonan/kr/sightseeing/3680/index.html",
-      "checkedAt": "2027-01-01T19:24:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-15-01",
@@ -802,8 +908,8 @@
       "beginnerFriendly": true,
       "hours": "9:00-21:00",
       "closedDays": "年末年始（12月29日-1月3日）、施設点検等による臨時休館あり",
-      "price": null,
-      "reservation": "個人利用は当日申請、占用利用は事前申請",
+      "price": "アリーナ（スケートエリア）大人500円・小人200円。用具レンタル: スケートボード 大人500円・小人200円、ヘルメット・プロテクター 各 大人200円・小人100円。大人は18歳以上",
+      "reservation": null,
       "sections": [
         "パークエリア",
         "ストリートエリア",
@@ -813,7 +919,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://www.pref.niigata.lg.jp/site/niigata-sports/supogasyuku-murakami002.html",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-17-01",
@@ -833,7 +940,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://www-pref-ishikawa-lg-jp.cache.yimg.jp/kisya/r6-1/documents/1023_15_sportsshinnkou.pdf",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-17-02",
@@ -848,16 +956,23 @@
       "hours": "平日14:00-19:00、土日祝日10:00-17:00",
       "closedDays": "毎週火曜日",
       "price": "無料（高校生まで。大人のみの利用は現時点で予定なし）",
-      "reservation": null,
+      "reservation": "予約不要。初回に会員登録（無料）が必要。入退館時に会員証のQRコードをかざす",
       "sections": [
         "スケートボードエリア",
         "3x3バスケットボールエリア",
         "ダンスエリア"
       ],
-      "rules": [],
+      "rules": [
+        "未就学児は保護者の同伴が必要（館内でも一緒に行動）",
+        "小学生から高校生は子どもだけで利用可",
+        "保護者以外の大人の入場・見学は不可",
+        "スケートボード・プロテクター等の無料貸出あり",
+        "飲食は休憩エリアで可（アルコールは不可）"
+      ],
       "notices": [],
       "sourceUrl": "http://noto-playground.jp/",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-19-01",
@@ -871,10 +986,11 @@
       "beginnerFriendly": null,
       "hours": "日没まで",
       "closedDays": null,
-      "price": null,
+      "price": "無料",
       "reservation": null,
       "sections": [
-        "2026年3月にセクションを設置（レールやバンクなど9つと報道。公式ページでは内訳未掲載）"
+        "セクション（2026年3月5日設置。種類と数は公式ページに記載なし）",
+        "芝生広場東側 12m×60m（720㎡）"
       ],
       "rules": [
         "ヘルメット・プロテクター・グローブ等の着用を推奨",
@@ -889,7 +1005,8 @@
         "2026年3月5日に優先エリア内へセクションが設置された"
       ],
       "sourceUrl": "https://www.kose-sp.pref.yamanashi.jp/info/use/454192/",
-      "checkedAt": "2027-01-01T19:33:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-20-01",
@@ -901,7 +1018,7 @@
       "longitude": 138.287598,
       "indoor": true,
       "beginnerFriendly": true,
-      "hours": null,
+      "hours": "運営スケジュールと利用時間は Unite up iizuna の Instagram で随時告知（来場前に要確認）",
       "closedDays": null,
       "price": null,
       "reservation": null,
@@ -914,7 +1031,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://iizuna.jp/fs/8/5/5/0/3/_/____NEWS_202602_EAST__1_.pdf?_=1769066674",
-      "checkedAt": "2027-01-01T19:33:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-21-01",
@@ -926,15 +1044,22 @@
       "longitude": 137.032364,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": "9:00-17:00（公園の開園時間）",
-      "closedDays": "火曜日（公園の休園日）",
+      "hours": "9:00〜17:00",
+      "closedDays": "公園の休園日、第3駐車場を駐車場として使う日、公園が定めた日。公式サイトで確認",
       "price": null,
       "reservation": null,
-      "sections": [],
+      "sections": [
+        "飛び出しバンク",
+        "ボックス",
+        "丸レール"
+      ],
       "rules": [],
-      "notices": [],
-      "sourceUrl": "https://rppm.jp/",
-      "checkedAt": "2027-01-01T19:28:00+09:00"
+      "notices": [
+        "第3駐車場を使わない日だけ開放する特設エリアです"
+      ],
+      "sourceUrl": "https://rppm.jp/blog/event/skateboard01/",
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-22-01",
@@ -946,18 +1071,21 @@
       "longitude": 138.858368,
       "indoor": true,
       "beginnerFriendly": true,
-      "hours": "月-金 15:00-22:00、土 11:00-22:00、日・祝 11:00-21:00",
+      "hours": "月–金 15:00–22:00、土 11:00–22:00、日・祝 11:00–21:00（スケートボードは21:00まで）",
       "closedDays": null,
       "price": "平日: 大人2時間1,000円・1日1,500円、18歳未満2時間900円・1日1,400円。土日祝: 大人2時間1,100円・1日1,600円、18歳未満2時間1,000円・1日1,500円。初回メンバー登録料550円",
-      "reservation": null,
-      "sections": [],
+      "reservation": "予約不要（混雑時は入場制限の場合あり）。初回は会員登録が必要。来店時に受付で会員証を提示し先払い。スクールは要予約",
+      "sections": [
+        "ミニランプ（高さ700mm、幅3000mm）"
+      ],
       "rules": [
         "スケートボード専用（BMX・インラインスケート不可）",
         "5歳以上、小学生以下はプロテクター・ヘルメット着用と保護者同伴が必要（公式サイト）"
       ],
       "notices": [],
       "sourceUrl": "http://www.stmpark.com/",
-      "checkedAt": "2027-01-01T19:29:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-22-02",
@@ -985,7 +1113,15 @@
       ],
       "notices": [],
       "sourceUrl": "https://fujiedascp.com/",
-      "checkedAt": "2027-01-01T19:29:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2026-12-28",
+          "end": "2027-01-03",
+          "reason": "8:00〜16:00に変更。夜間照明なし"
+        }
+      ]
     },
     {
       "id": "SV-23-01",
@@ -1015,7 +1151,8 @@
       ],
       "notices": [],
       "sourceUrl": "http://www.city.komaki.aichi.jp/admin/soshiki/toshiseisakubu/kouen/6/2/2/3429.html",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-23-02",
@@ -1026,12 +1163,17 @@
       "latitude": 35.018227,
       "longitude": 137.011688,
       "indoor": false,
-      "beginnerFriendly": null,
+      "beginnerFriendly": true,
       "hours": "9:00–21:00",
-      "closedDays": null,
+      "closedDays": "年末年始とメンテナンス日（年数日）。年末年始の期間は公式ページ内で「12/31 17:00–翌1/2」と「12/28–翌1/3」の2通りの記載あり",
       "price": "個人利用 500円/時間・人、占有利用 4,000円/時間",
       "reservation": "個人利用は予約不要（スポーツステーションで受付）。占有利用は要予約",
-      "sections": [],
+      "sections": [
+        "アスファルト舗装のコート（25m×17m）",
+        "夜間照明4基",
+        "バスケットゴール1基",
+        "シャワー・更衣室・ロッカー（コート利用者は無料）"
+      ],
       "rules": [
         "刈谷市総合運動公園内のアーバンスポーツコート",
         "スケートボード・BMX・3x3バスケットボール・パルクール利用可",
@@ -1039,7 +1181,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://urbansquare-kariya.com/",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-23-03",
@@ -1051,15 +1194,16 @@
       "longitude": 136.951477,
       "indoor": null,
       "beginnerFriendly": null,
-      "hours": null,
-      "closedDays": "水曜日",
+      "hours": "平日15:00–22:00、土日祝12:00–21:00（変更の場合あり。前日のFacebook・Instagramで確認）",
+      "closedDays": "金曜日",
       "price": null,
       "reservation": null,
       "sections": [],
       "rules": [],
       "notices": [],
       "sourceUrl": "http://www.drive-skate.nagoya/",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-23-04",
@@ -1082,7 +1226,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://faq.city.nagoya.jp/faq/detail.aspx?id=773",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-23-05",
@@ -1107,7 +1252,15 @@
       ],
       "notices": [],
       "sourceUrl": "https://mikawaya-sk8shop.com/pages/%E4%B8%89%E6%B2%B3%E5%B1%8B%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%88%E3%83%91%E3%83%BC%E3%82%AF",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-01",
+          "end": "2027-01-03",
+          "reason": "初売りのため営業時間が変則的。公式サイトで確認"
+        }
+      ]
     },
     {
       "id": "SV-23-06",
@@ -1122,7 +1275,7 @@
       "hours": "水・木・金16:00–21:00、土日祝10:00–19:00",
       "closedDays": "月曜・火曜（祝日は10:00–19:00で営業）",
       "price": "1日券 平日1,000円／土日祝1,300円（別途、年額登録料1,000円。2027年1月31日までの登録手続きで初回登録料無料）",
-      "reservation": "事前登録と利用規約への同意が必要",
+      "reservation": "事前登録と利用規約への同意が必要（来店時の登録も可）。2026年12月1日の規約改定により、過去の利用者も含め全員が改めて手続きが必要。未成年は親権者の署名が必要",
       "sections": [
         "キドニーボウル",
         "ランプ（プールコーピング）",
@@ -1136,11 +1289,17 @@
         "怪我・事故は自己責任",
         "未成年は保護者の同意が必要"
       ],
-      "notices": [
-        "2026年12月28日–2027年1月5日は年末年始休業"
-      ],
+      "notices": [],
       "sourceUrl": "https://dogbowl.jp/",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2026-12-28",
+          "end": "2027-01-05",
+          "reason": "年末年始休業"
+        }
+      ]
     },
     {
       "id": "SV-23-07",
@@ -1152,7 +1311,7 @@
       "longitude": 137.154221,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "終日（占用利用は7:00–23:00、音の出る行為は21:40まで）",
       "closedDays": null,
       "price": null,
       "reservation": null,
@@ -1165,7 +1324,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.city.toyota.aichi.jp:443/_res/projects/default_project/_page_/001/031/163/r0610/241122.pdf",
-      "checkedAt": "2027-01-01T19:32:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-25-01",
@@ -1197,7 +1357,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.pref.shiga.lg.jp/rb00/15135.html",
-      "checkedAt": "2027-01-01T19:13:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-25-02",
@@ -1212,7 +1373,7 @@
       "hours": "平日10:00-20:00、土日祝9:00-19:00",
       "closedDays": null,
       "price": "パーク1日利用1,100円、レンタル500円",
-      "reservation": "パーク利用は予約不要。レッスンはLINEで相談",
+      "reservation": "初回登録・申込書は不要。パーク利用は来場時に受付で料金を支払う。レッスンはLINEで相談",
       "sections": [
         "ミニランプ",
         "ランプ",
@@ -1224,7 +1385,8 @@
       ],
       "notices": [],
       "sourceUrl": "http://www.89sk8.com/",
-      "checkedAt": "2027-01-01T19:13:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-26-01",
@@ -1238,18 +1400,17 @@
       "beginnerFriendly": true,
       "hours": "メインパーク 9:00～19:00、ミニパーク 9:00～21:00",
       "closedDays": null,
-      "price": null,
-      "reservation": "会員登録と電子チケットによる入場（スマートロックシステム）",
+      "price": "中学生以下は無料。高校生・大学生料金の設定あり（金額は出典に記載なし）",
+      "reservation": "電子チケットによる無人受付入場（スマートロックシステム）。スマートフォン等がない方は有人対応で利用可能",
       "sections": [
         "メインパーク（約1,600㎡、大型バーチカル約3.3m）",
         "ミニパーク（約900㎡、スケートボード初心者エリア、3x3バスケコート）"
       ],
       "rules": [],
-      "notices": [
-        "種目別利用日カレンダーが公式サイトで案内されている（2027年1月分のお知らせあり）"
-      ],
+      "notices": [],
       "sourceUrl": "https://takaragaike-kyoto.jp/facilities/#05",
-      "checkedAt": "2027-01-01T19:16:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-26-03",
@@ -1263,13 +1424,14 @@
       "beginnerFriendly": null,
       "hours": null,
       "closedDays": null,
-      "price": null,
+      "price": "無料",
       "reservation": null,
       "sections": [],
       "rules": [],
       "notices": [],
       "sourceUrl": "https://www.city.kyotanabe.lg.jp/kosodate/cmsfiles/contents/0000012/12348/kosodateouennguidebook2026_2.pdf",
-      "checkedAt": "2027-01-01T19:16:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-27-01",
@@ -1286,10 +1448,14 @@
       "price": "平日 1時間700円・1日フリー1,200円／土日祝と長期休暇期間中 1時間700円・3時間1,200円・1日フリー1,700円（税込）",
       "reservation": "会員登録（無料）が必要",
       "sections": [],
-      "rules": [],
+      "rules": [
+        "パーク周辺での滑走は自粛する",
+        "入場制限時は、平日3時間以上、土日祝・長期休暇期間5時間以上の利用者に退場をお願いする場合がある"
+      ],
       "notices": [],
       "sourceUrl": "https://akamaru-sk8park.jp/",
-      "checkedAt": "2027-01-01T19:17:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-27-02",
@@ -1301,9 +1467,9 @@
       "longitude": 135.566818,
       "indoor": true,
       "beginnerFriendly": null,
-      "hours": null,
-      "closedDays": null,
-      "price": null,
+      "hours": "平日15:00–22:00、土日祝12:00–21:00",
+      "closedDays": "火曜日、水曜日",
+      "price": "2時間1,100円、4時間1,650円、1日2,200円、1時間追加550円。レンタル（スケートボード、セーフティー）550円",
       "reservation": "利用登録書および契約書への同意が必要。未成年は保護者の同意、小学生以下は成年の保護者の同伴が必要",
       "sections": [
         "ミニランプ",
@@ -1320,7 +1486,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.hasco.co.jp/skatepark/",
-      "checkedAt": "2027-01-01T19:17:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-28-01",
@@ -1350,7 +1517,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.npoask.com/park",
-      "checkedAt": "2027-01-01T19:18:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-29-01",
@@ -1362,9 +1530,9 @@
       "longitude": 135.809662,
       "indoor": null,
       "beginnerFriendly": null,
-      "hours": null,
-      "closedDays": "毎週月曜日（月曜日が祝日の場合は開場し、最も近い次の平日が休場日）、年末年始（12月28日-1月4日）",
-      "price": null,
+      "hours": "9:00–21:00（使用申請の受付は8:30–17:00）",
+      "closedDays": "毎週月曜日（月曜日が祝日の場合は開場し、最も近い次の平日が休場日）、年末年始（12月28日–1月4日）。12月の最終営業日は清掃・点検のため貸出なし",
+      "price": "有料（金額は町公式ページの使用料PDFを参照）。登録料は無料。ヘルメット・プロテクターの無料貸出あり（数に限りあり）",
       "reservation": "使用者登録と施設の使用申請が必要。申請は1か月前から可能で、中央体育館で受付（受付時間8:30-17:00）。登録期間は3年間",
       "sections": [],
       "rules": [
@@ -1373,11 +1541,17 @@
         "小学生以下の入場には保護責任者の同伴が必要",
         "施設内での事故・けがは自己責任"
       ],
-      "notices": [
-        "2027-02-23 - 2027-03-05 施設改装工事のため利用不可（町公式ページの案内）"
-      ],
+      "notices": [],
       "sourceUrl": "https://www.town.tawaramoto.nara.jp/gyosei/shisetsu/sport/7442.html",
-      "checkedAt": "2027-01-01T19:16:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-02-23",
+          "end": "2027-03-05",
+          "reason": "施設改装工事のため利用不可"
+        }
+      ]
     },
     {
       "id": "SV-31-01",
@@ -1389,11 +1563,13 @@
       "longitude": 134.218918,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "高校生以上は通年9:00–21:00。中学生以下は4–9月9:00–18:00、10–3月9:00–17:00",
       "closedDays": "年末年始（12月29日-翌年1月3日）。鳥取市中央人権福祉センターの臨時駐車場等として使用する時は休場",
       "price": null,
-      "reservation": "予約不要（自由利用）",
-      "sections": [],
+      "reservation": null,
+      "sections": [
+        "夜間照明（21:00に自動消灯）"
+      ],
       "rules": [
         "保護具（ヘルメット、プロテクターなど）を装着すること",
         "小学生以下（13歳未満）の利用は保護者同伴",
@@ -1402,11 +1578,17 @@
         "火気の使用（喫煙、花火等）禁止",
         "ペットを連れての入場禁止"
       ],
-      "notices": [
-        "2027年1月の休場予定が公式ページに掲載されている（1月13日・16日・25日・26日は終日全面休場、1月19日・22日は半面休場）"
-      ],
+      "notices": [],
       "sourceUrl": "https://www.city.tottori.lg.jp/page/6132.html",
-      "checkedAt": "2027-01-01T19:37:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2027-01-13",
+          "end": "2027-01-26",
+          "reason": "13・16・25・26日は終日休場、19・22日は半面休場"
+        }
+      ]
     },
     {
       "id": "SV-34-01",
@@ -1420,7 +1602,7 @@
       "beginnerFriendly": true,
       "hours": "10:00-20:00（競輪開催日等により変更の場合あり）",
       "closedDays": null,
-      "price": null,
+      "price": "1日利用：学生（小学生～高校生）1,100円、一般1,500円。ナイトタイム（17:00–20:00）：学生800円、一般1,200円。未就学児は無料（同伴者は有料）。10回回数券あり。別途会員登録料500円（1年ごとに更新）",
       "reservation": "会員登録が必要（登録料500円）。上級者ゾーンは受付時にスタッフが利用可否を判断",
       "sections": [
         "スケートボード＆BMX初級者ゾーン",
@@ -1436,7 +1618,8 @@
         "2026年3月29日オープン、2026年4月18日グランドオープン（アーバンサイクルパークス広島／広島競輪場内、運営：株式会社チャリ・ロト）"
       ],
       "sourceUrl": "https://ucp-hiroshima.com/",
-      "checkedAt": "2027-01-01T19:39:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-39-01",
@@ -1462,7 +1645,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.kc-sports.or.jp/facilities/f100/f109/",
-      "checkedAt": "2027-01-01T19:40:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-39-02",
@@ -1476,7 +1660,7 @@
       "beginnerFriendly": null,
       "hours": "9:00-21:00",
       "closedDays": "1月1日～1月3日、12月29日～12月31日",
-      "price": null,
+      "price": "大人1日220円。18歳未満と高校生は無料。会員制料金・全面使用料金もあり",
       "reservation": "使用許可申請書を管理事務所へ提出し、許可を受ける必要がある",
       "sections": [],
       "rules": [
@@ -1487,7 +1671,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.city.shimanto.lg.jp/uploaded/life/21073_48261_misc.pdf",
-      "checkedAt": "2027-01-01T19:40:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-40-01",
@@ -1499,8 +1684,8 @@
       "longitude": 130.429535,
       "indoor": true,
       "beginnerFriendly": null,
-      "hours": null,
-      "closedDays": null,
+      "hours": "平日：会員9:00–23:00、一般15:00–23:00。土日祝：会員・一般とも12:00–21:00",
+      "closedDays": "不定休",
       "price": null,
       "reservation": null,
       "sections": [],
@@ -1509,7 +1694,8 @@
       ],
       "notices": [],
       "sourceUrl": "https://www.fukuoka-sb.com/",
-      "checkedAt": "2027-01-01T19:46:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-40-02",
@@ -1521,7 +1707,7 @@
       "longitude": 130.483704,
       "indoor": false,
       "beginnerFriendly": null,
-      "hours": null,
+      "hours": "2・3・9・10月8:00–19:00、4・5月8:00–20:00、6–8月8:00–20:30、11–1月8:00–18:00（12–2月はコスモス館前駐車場を17:00に施錠）",
       "closedDays": null,
       "price": "無料",
       "reservation": "利用申込・予約は不要",
@@ -1536,7 +1722,8 @@
         "大会などのイベント開催日は利用不可"
       ],
       "sourceUrl": "https://www.city.koga.fukuoka.jp/cityhall/facilities/green/002.php",
-      "checkedAt": "2027-01-01T19:46:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-45-01",
@@ -1559,7 +1746,8 @@
         "指定管理者は宮交ビルマネジメント株式会社"
       ],
       "sourceUrl": "https://www.city.miyazaki.miyazaki.jp/institution/list/item599/",
-      "checkedAt": "2027-01-01T19:47:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     },
     {
       "id": "SV-47-01",
@@ -1579,7 +1767,8 @@
       "rules": [],
       "notices": [],
       "sourceUrl": "https://www.city.okinawa.okinawa.jp/documents/24265/jigyouhoushin.pdf",
-      "checkedAt": "2027-01-01T19:44:00+09:00"
+      "checkedAt": "2027-01-01T21:00:00+09:00",
+      "closurePeriods": []
     }
   ]
 }

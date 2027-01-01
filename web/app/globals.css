@@ -403,6 +403,23 @@ button:disabled {
   cursor: default;
 }
 
+a.menu-row {
+  color: inherit;
+  text-decoration: none;
+}
+
+.report {
+  margin-top: 12px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.report a {
+  display: inline-block;
+  padding: 10px 8px;
+  color: inherit;
+}
+
 .about {
   max-width: 640px;
   font-size: 14px;

@@ -119,7 +119,7 @@ func TestProductionCatalogContainsOnlyVerifiedRealFacilities(t *testing.T) {
 	}
 	catalogPath := filepath.Join(filepath.Dir(currentFile), "..", "..", "data", "facilities.json")
 
-	asOf := time.Date(2026, time.July, 21, 0, 0, 0, 0, time.FixedZone("JST", 9*60*60))
+	asOf := time.Date(2027, time.January, 2, 0, 0, 0, 0, time.FixedZone("JST", 9*60*60))
 	catalog, err := LoadCatalogFileAt(catalogPath, asOf)
 	if err != nil {
 		t.Fatalf("LoadCatalogFile() error = %v", err)
@@ -136,7 +136,8 @@ func TestProductionCatalogContainsOnlyVerifiedRealFacilities(t *testing.T) {
 		if len(item.ScheduleNotes) == 0 {
 			t.Fatalf("production facility %s has no schedule notes", item.ID)
 		}
-		if !IsDynamicInformationFresh(item.DynamicVerifiedAt, asOf) || !IsStableInformationFresh(item.StableVerifiedAt, asOf) {
+		// 営業情報は施設ごとに再確認するため、確認日がそろわない。期限は catalogcheck で調べる
+		if !IsStableInformationFresh(item.StableVerifiedAt, asOf) {
 			t.Fatalf("production facility %s is stale at catalog snapshot", item.ID)
 		}
 		prefectureCounts[item.Prefecture]++
