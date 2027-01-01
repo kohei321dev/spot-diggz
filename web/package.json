@@ -10,7 +10,7 @@
     "prebuild": "npm run data",
     "build": "next build",
     "start": "next start",
-    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test test/",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"test/*.test.mjs\"",
     "test:e2e": "playwright test"
   },
   "dependencies": {
