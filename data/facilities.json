@@ -219,7 +219,7 @@
         }
       ],
       "price": "屋外550円、屋内・屋外1,100円（1日）",
-      "reservation": "初回は利用登録と身分証明書の提示が必要です。",
+      "reservation": "初回は利用登録と身分証明書の提示が必要です。中学生以下の登録は保護者の同伴と署名が必要です。",
       "beginnerFriendly": true,
       "features": [
         "indoor",
@@ -252,7 +252,7 @@
           "Check the official source for events and current notices before visiting."
         ],
         "price": "JPY 550 for outdoor use or JPY 1,100 for indoor and outdoor use per day",
-        "reservation": "First-time users must register and present identification.",
+        "reservation": "First-time users must register and show identification. Junior high school students and younger need a guardian present and a guardian signature.",
         "rules": [
           "A helmet is mandatory; users without one cannot enter.",
           "Children aged five or under cannot use the park, and elementary-school children require a guardian at all times.",
@@ -276,7 +276,7 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
       "hoursBasis": "official"
@@ -309,12 +309,6 @@
       ],
       "closurePeriods": [
         {
-          "type": "one_time",
-          "start": "2026-07-23",
-          "end": "2026-07-23",
-          "reason": "2026年7月の第4木曜休場"
-        },
-        {
           "type": "annual",
           "start": "12-29",
           "end": "01-03",
@@ -322,7 +316,7 @@
         }
       ],
       "price": "高校生以上600円、中学生以下無料。初回登録料500円",
-      "reservation": "初回登録と顔写真が必要です。一般利用は当日窓口でチェックインします。",
+      "reservation": "初回は利用者登録（登録料500円・顔写真）が必要です。中学生以下は保護者の同意の署名が必要です。利用時は窓口でチェックインします。",
       "beginnerFriendly": true,
       "features": [
         "outdoor",
@@ -355,7 +349,7 @@
           "Rain, repairs, crowding, or events may restrict use."
         ],
         "price": "JPY 600 for high-school students and adults; free for junior-high students and younger; JPY 500 first registration",
-        "reservation": "First-time registration and a portrait photo are required; general users check in at the desk on arrival.",
+        "reservation": "First-time users must register (JPY 500 and a face photo). Junior high school students and younger need a signed guardian consent. Check in at the counter for each visit.",
         "rules": [
           "Children under five cannot use the park, and elementary-school children need an adult guardian.",
           "Junior-high-school students need an adult guardian after 18:00.",
@@ -368,7 +362,7 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
       "hoursBasis": "official"
@@ -392,7 +386,7 @@
         {
           "day": "daily",
           "opens": "08:30",
-          "closes": "18:30"
+          "closes": "16:30"
         },
         {
           "day": "thursday",
@@ -400,7 +394,7 @@
         }
       ],
       "scheduleNotes": [
-        "利用終了は日没まで、最長19:00です。鮮度期間内の日没に合わせ、推薦判定は安全側の18:30までとします。",
+        "利用は日没までで、最長19:00です。表示の16:30は冬の日没に合わせた目安です。",
         "木曜が祝日の場合は翌平日が休場です。警報や危険な天候時は休止します。"
       ],
       "closurePeriods": [
@@ -436,7 +430,7 @@
         "name": "Miki Skateboard Park",
         "address": "1128-2 Uenomaru-cho, Miki, Hyogo",
         "scheduleNotes": [
-          "Use ends at sunset and no later than 19:00. Recommendations conservatively use 18:30 during the current freshness window.",
+          "Use ends at sunset and no later than 19:00. The listed 16:30 is an estimate based on winter sunset.",
           "When Thursday is a public holiday, the next weekday closes instead. Warnings or dangerous weather may suspend use."
         ],
         "price": "JPY 2,000/year for Miki residents or workers, JPY 3,000/year otherwise, JPY 300 day trial; preschool children free",
@@ -456,7 +450,7 @@
       "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
-      "hoursBasis": "official"
+      "hoursBasis": "conservative"
     },
     {
       "facilityId": "HYG-F002",
@@ -486,12 +480,6 @@
         "雨、補修、メンテナンス、大会、講習会で利用を制限する場合があります。"
       ],
       "closurePeriods": [
-        {
-          "type": "one_time",
-          "start": "2026-07-28",
-          "end": "2026-07-28",
-          "reason": "2026年7月の第4火曜休場"
-        },
         {
           "type": "annual",
           "start": "12-29",
@@ -542,7 +530,7 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
       "hoursBasis": "official"
@@ -571,7 +559,7 @@
         "臨時休場や教室開催は来場前に御坊市の公式情報を確認してください。"
       ],
       "price": "無料",
-      "reservation": "年度ごとの利用登録が必要です。",
+      "reservation": "事前登録が必要です（登録した年度の3月31日まで有効）。中学生以下は保護者が申請します。入場は二次元コードか暗証番号で解錠します。",
       "beginnerFriendly": true,
       "features": [
         "outdoor",
@@ -581,9 +569,9 @@
         "rail"
       ],
       "rules": [
-        "小学生以下は保護者の同伴が必要です。",
-        "安全のためヘルメットを着用してください。",
-        "利用前に現地掲示のルールを確認してください。"
+        "小学生以下はヘルメット必須です。ほかの人にもヘルメットとプロテクターの着用を推奨しています。",
+        "小学生以下は全日、中学生は日没から21時まで、保護者または18歳以上の引率者の付き添いが必要です。",
+        "パーク外での滑走、手作りセクションの持ち込み、飲酒、喫煙は禁止です。"
       ],
       "access": {
         "parking": "御坊総合運動公園の駐車場を利用",
@@ -596,11 +584,11 @@
           "Check Gobo City's official information for temporary closures or lessons before visiting."
         ],
         "price": "Free",
-        "reservation": "Annual user registration is required.",
+        "reservation": "Advance registration is required and valid until March 31 of the fiscal year. A guardian must apply for junior high school students and younger. Enter using the issued QR code or PIN.",
         "rules": [
-          "Elementary-school children and younger need a guardian.",
-          "Wear a helmet for safety.",
-          "Check the posted on-site rules before use."
+          "Helmets are mandatory for elementary-school children and younger and, with pads, recommended for everyone else.",
+          "Elementary-school children and younger need a guardian or an escort aged 18 or older at all times; junior high school students need one from sunset to 21:00.",
+          "Skating outside the park, bringing homemade obstacles, alcohol, and smoking are prohibited."
         ],
         "accessNotes": "Inside Gobo General Sports Park; use the park parking areas."
       },
@@ -609,10 +597,18 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
-      "hoursBasis": "official"
+      "hoursBasis": "official",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2026-12-26",
+          "end": "2027-02-25",
+          "reason": "工事のため周回コース・初心者コース・モーグル（パンプ）セクションは利用不可。ほかは利用可"
+        }
+      ]
     },
     {
       "facilityId": "WAK-F002",
@@ -636,7 +632,7 @@
       ],
       "scheduleNotes": [
         "5月から8月は19:00まで延長されますが、推薦判定は通年利用できる17:00までとします。",
-        "臨時の利用制限は公式情報を確認してください。"
+        "雨天時は使用中止です。警報等の発令時も中止になる場合があります。"
       ],
       "closurePeriods": [
         {
@@ -647,7 +643,7 @@
         }
       ],
       "price": "年度利用料1,100円",
-      "reservation": "年度ごとの利用登録が必要です。",
+      "reservation": "総合公園管理事務所で利用者登録が必要です。中学生以下は保護者の同意等が必要です。",
       "beginnerFriendly": true,
       "features": [
         "outdoor",
@@ -658,8 +654,8 @@
       ],
       "rules": [
         "利用対象は5歳以上です。",
-        "年齢に応じた保護者同伴など、受付の利用条件に従ってください。",
-        "防具とレンタルの最新状況は受付で確認してください。"
+        "小学生以下は保護者の付き添いが必要です。",
+        "スケートボード場の外での滑走は禁止です。騒音防止のため、ソフトウィールを推奨しています。"
       ],
       "access": {
         "parking": "つつじが丘総合公園の駐車場を利用",
@@ -670,14 +666,14 @@
         "address": "4-4 Tsutsujigaoka, Wakayama, Wakayama",
         "scheduleNotes": [
           "Hours extend to 19:00 from May through August, but recommendations conservatively use the year-round 17:00 closing time.",
-          "Check the official source for temporary restrictions."
+          "Use is suspended in rain and may also be suspended when warnings are issued."
         ],
         "price": "JPY 1,100 per fiscal year",
-        "reservation": "Annual user registration is required.",
+        "reservation": "User registration at the park office is required. Junior high school students and younger need guardian consent.",
         "rules": [
           "Users must be at least five years old.",
-          "Follow reception requirements for guardian accompaniment based on age.",
-          "Ask reception about current protective-gear and rental availability."
+          "Elementary-school children and younger need an accompanying guardian.",
+          "Skating outside the skateboard area is prohibited. Soft wheels are recommended to reduce noise."
         ],
         "accessNotes": "Inside Tsutsujigaoka General Park; use the park parking areas."
       },
@@ -686,7 +682,7 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
       "hoursBasis": "official"
@@ -730,9 +726,9 @@
         "flat-area"
       ],
       "rules": [
-        "ヘルメットを着用してください。",
-        "利用申請後、施設の利用ルールに従ってください。",
-        "初心者練習エリアと他の利用者の動線に注意してください。"
+        "ヘルメットを着用してください。プロテクターも推奨しています。",
+        "小学校低学年以下は保護者が見守ってください。",
+        "スケートボード、インラインスケート、ローラースケート専用です。許可のない機材の持ち込みは禁止です。"
       ],
       "access": {
         "parking": "大宮緑地総合運動公園の駐車場を利用",
@@ -747,9 +743,9 @@
         "price": "Free",
         "reservation": "An advance use application is required.",
         "rules": [
-          "Wear a helmet.",
-          "After applying, follow the facility's use rules.",
-          "Be mindful of the beginner practice area and other users' paths."
+          "Wear a helmet. Pads are also recommended.",
+          "Guardians must watch over children in the lower elementary grades and younger.",
+          "The area is only for skateboards, inline skates, and roller skates. Bringing equipment without permission is prohibited."
         ],
         "accessNotes": "Inside Omiya Ryokuchi General Sports Park; use the park parking areas."
       },
@@ -758,7 +754,7 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
       "generalUseStatus": "regular",
       "hoursBasis": "official"
@@ -788,21 +784,10 @@
         }
       ],
       "scheduleNotes": [
-        "大会、教室、点検等による利用変更は奈良市の公式情報を確認してください。"
+        "大会、教室、点検等による利用変更は奈良市の公式情報を確認してください。",
+        "水曜が休日に当たるときは翌日が休場です。休日の翌日も、土日・休日に当たるときを除いて休場します。"
       ],
       "closurePeriods": [
-        {
-          "type": "one_time",
-          "start": "2026-07-21",
-          "end": "2026-07-21",
-          "reason": "海の日の翌日休場"
-        },
-        {
-          "type": "one_time",
-          "start": "2026-08-12",
-          "end": "2026-08-12",
-          "reason": "山の日の翌日休場（通常の水曜休場にも該当）"
-        },
         {
           "type": "annual",
           "start": "12-26",
@@ -811,7 +796,7 @@
         }
       ],
       "price": "一般500円、高校生以下250円。土日祝は各20%増",
-      "reservation": "利用登録と本人確認書類が必要です。",
+      "reservation": "初回はロートフィールド奈良の窓口で利用者登録が必要です（17:00まで、登録証は3年間有効）。中学生以下は保護者の同意署名が必要です。",
       "beginnerFriendly": true,
       "features": [
         "outdoor",
@@ -823,9 +808,9 @@
         "handrail"
       ],
       "rules": [
-        "未就学児は利用できません。",
-        "ヘルメットを着用してください。",
-        "登録時と利用時は施設の年齢別ルールに従ってください。"
+        "ヘルメットの着用は必須です（有料レンタルあり）。",
+        "小学生は成年の保護者の付き添いが必要です（保護者1人につき小学生3人まで）。",
+        "窓口で渡されるリストバンドを着けてください。"
       ],
       "access": {
         "parking": "ロートフィールド奈良周辺の案内に従ってください",
@@ -835,14 +820,15 @@
         "name": "ROHTO Skateboard Park Nara",
         "address": "4-8-10 Horen-Sahoyama, Nara, Nara",
         "scheduleNotes": [
-          "Check Nara City's official information for changes caused by events, lessons, or inspections."
+          "Check Nara City's official information for changes caused by events, lessons, or inspections.",
+          "When Wednesday is a public holiday, the next day closes instead. The day after a public holiday also closes unless it is a weekend or holiday."
         ],
         "price": "JPY 500 for adults or JPY 250 for high-school students and younger; 20% surcharge on weekends and public holidays",
-        "reservation": "User registration and identification are required.",
+        "reservation": "First-time users must register at the Rohto Field Nara counter by 17:00; the card is valid for three years. Junior high school students and younger need a signed guardian consent.",
         "rules": [
-          "Preschool children cannot use the park.",
-          "Wear a helmet.",
-          "Follow the facility's age-specific rules when registering and using the park."
+          "Helmets are mandatory; paid rental is available.",
+          "Elementary-school children need an adult guardian (up to three children per guardian).",
+          "Wear the wristband issued at the counter."
         ],
         "accessNotes": "Adjacent to ROHTO Field Nara; follow the venue's current parking guidance."
       },
@@ -883,12 +869,6 @@
       ],
       "closurePeriods": [
         {
-          "type": "one_time",
-          "start": "2026-07-22",
-          "end": "2026-07-22",
-          "reason": "2026年7月の第4水曜休館"
-        },
-        {
           "type": "annual",
           "start": "12-29",
           "end": "01-03",
@@ -910,7 +890,8 @@
       "rules": [
         "利用前に現地で誓約書を提出してください。",
         "子どもの利用は施設の年齢別同伴ルールに従ってください。",
-        "防具を着用し、初心者用基礎セクションから安全に利用してください。"
+        "防具を着用し、初心者用基礎セクションから安全に利用してください。",
+        "スケートボード専用です。BMX、キックボード、インラインスケートなどは利用できません。貸出備品はありません。"
       ],
       "access": {
         "parking": "おきのすインドアパークの駐車場案内に従ってください",
@@ -929,7 +910,8 @@
         "rules": [
           "Submit the on-site pledge before use.",
           "Follow the facility's age-specific guardian rules for children.",
-          "Wear protective gear and use the beginner basic sections safely."
+          "Wear protective gear and use the beginner basic sections safely.",
+          "The park is for skateboards only; BMX bikes, kick scooters, and inline skates are not allowed. No rental equipment is available."
         ],
         "accessNotes": "Inside the Eastern Disaster Prevention Center Okinosu Indoor Park; follow current parking guidance."
       },
@@ -1059,9 +1041,9 @@
         "beginner-area"
       ],
       "rules": [
-        "スケートボード、インラインスケート、BMX、キックボードを利用できます。",
+        "スケートボード、インラインスケート、BMXなどを利用できます。",
         "ヘルメットとプロテクターを着用してください。",
-        "悪天候や増水時は管理者の案内に従ってください。"
+        "大雨・暴風警報の発令時や増水時は利用できません。喫煙とペット同伴は禁止です。"
       ],
       "access": {
         "parking": "深北緑地の駐車場を利用",
@@ -1077,9 +1059,9 @@
         "price": "Free",
         "reservation": "No reservation is required; share the space when busy.",
         "rules": [
-          "Skateboards, inline skates, BMX, and kick scooters are allowed.",
-          "Wear a helmet and protective gear.",
-          "Follow the operator's instructions during bad weather or flooding."
+          "Skateboards, inline skates, and BMX bikes are allowed.",
+          "Wear a helmet and protective pads.",
+          "The area cannot be used during heavy-rain or storm warnings or high water. Smoking and pets are prohibited."
         ],
         "accessNotes": "In Fukakita Ryokuchi; use the park parking areas."
       },
@@ -1108,26 +1090,27 @@
         {
           "day": "daily",
           "opens": "09:00",
-          "closes": "19:00"
+          "closes": "17:00"
         }
       ],
       "generalUseStatus": "limited",
       "hoursBasis": "conservative",
-      "availabilityNote": "施設固有の滑走時間が公式ページで明示されていないため、7月の公園スポーツ施設時間を安全側の目安として表示します。来場前に管理者へ確認してください。",
+      "availabilityNote": "施設固有の滑走時間が公式ページで明示されていないため、公園スポーツ施設の通常時間を目安として表示します。来場前に管理者へ確認してください。",
       "scheduleNotes": [
-        "公園のスポーツ施設は5月から8月中旬まで19:00までの案内です。",
+        "公園のスポーツ施設は5月中旬から8月中旬まで19:00までの案内です。",
         "年末年始は休場します。"
       ],
       "price": "無料",
       "reservation": "予約不要です。施設固有の利用条件は現地掲示を確認してください。",
-      "beginnerFriendly": false,
+      "beginnerFriendly": true,
       "features": [
         "outdoor",
         "flat-area"
       ],
       "rules": [
-        "スケートボードエリア内で利用してください。",
-        "ヘルメットとプロテクターを着用してください。"
+        "ヘルメットとプロテクターを着用してください。",
+        "BMX等の自転車の利用と、レールやボックス等の持ち込みは禁止です。",
+        "火気、飲酒、喫煙は禁止です。譲り合って利用してください。"
       ],
       "access": {
         "parking": "久宝寺緑地の駐車場を利用",
@@ -1136,16 +1119,17 @@
       "englishTranslation": {
         "name": "Kyuhoji Ryokuchi Skateboard Area",
         "address": "323 Nishikyuhoji, Yao, Osaka",
-        "availabilityNote": "The official page does not state a skate-specific schedule, so July park sports-facility hours are shown as a conservative guide. Confirm before visiting.",
+        "availabilityNote": "The official page does not state hours for the skate area, so the park sports facilities' regular hours are shown as an estimate. Check with the operator before visiting.",
         "scheduleNotes": [
-          "The park's sports facilities are listed as open until 19:00 from May through mid-August.",
+          "The park's sports facilities are listed as open until 19:00 from mid-May through mid-August.",
           "The park closes over the year-end and New Year period."
         ],
         "price": "Free",
         "reservation": "No reservation is required; check the posted facility-specific rules.",
         "rules": [
-          "Use the designated skateboard area.",
-          "Wear a helmet and protective gear."
+          "Wear a helmet and protective pads.",
+          "BMX and other bicycles are not allowed, and bringing rails or boxes is prohibited.",
+          "Fire, alcohol, and smoking are prohibited. Share the area considerately."
         ],
         "accessNotes": "In Kyuhoji Ryokuchi; use the park parking areas."
       },
@@ -1261,7 +1245,8 @@
       ],
       "rules": [
         "スケートボードはRinX-SQUARE内で利用してください。",
-        "ヘルメットとプロテクターを着用し、他の利用者と譲り合ってください。"
+        "ヘルメットとプロテクターを着用し、他の利用者と譲り合ってください。",
+        "レールなどのセクションの持ち込みと、飲酒・喫煙は禁止です。夜間の利用は控えてください。"
       ],
       "access": {
         "stations": [
@@ -1282,7 +1267,8 @@
         "reservation": "No reservation is normally required, but events or exclusive use can close the area.",
         "rules": [
           "Use skateboards only within RinX-SQUARE.",
-          "Wear a helmet and protective gear and share the space with other users."
+          "Wear a helmet and protective gear and share the space with other users.",
+          "Bringing rails or other obstacles, alcohol, and smoking are prohibited. Refrain from use at night."
         ],
         "accessNotes": "About five minutes on foot from Rinku-Town Station; paid park parking is available."
       },
@@ -1396,7 +1382,7 @@
         "24時間営業ですが、月曜は定休です。",
         "会員登録と年会費が必要です。"
       ],
-      "price": "無料（登録料・年会費1,000円）",
+      "price": "登録料・年会費1,000円。レンタルは有料（スケートボード700円、ヘルメットとサポーター各300円）",
       "reservation": "会員登録が必要です。登録とレンタル受付はGOOD TIMESで行います。",
       "beginnerFriendly": true,
       "features": [
@@ -1427,7 +1413,7 @@
           "Open 24 hours, closed on Mondays.",
           "Membership registration and an annual fee are required."
         ],
-        "price": "Free after registration; registration and annual fee JPY 1,000",
+        "price": "JPY 1,000 registration and annual fee. Paid rental: skateboard JPY 700, helmet and pads JPY 300 each",
         "reservation": "Membership is required; registration and rentals are handled at GOOD TIMES.",
         "rules": [
           "Skateboarding is not allowed outside the designated park within Nagai Park.",
@@ -1440,7 +1426,7 @@
       "status": "verified",
       "confidence": "medium",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00"
     },
     {
@@ -1467,15 +1453,10 @@
       "hoursBasis": "official",
       "scheduleNotes": [
         "受付は8:45からです。第4火曜（祝日の場合は第3火曜）を基本に休場します。",
-        "年末年始、イベント、保守、天候等で利用制限があります。"
+        "年末年始、イベント、保守、天候等で利用制限があります。",
+        "10月第1土曜・日曜は、だんじり祭りのため臨時休館します。"
       ],
       "closurePeriods": [
-        {
-          "type": "one_time",
-          "start": "2026-07-28",
-          "end": "2026-07-28",
-          "reason": "2026年7月の第4火曜休場"
-        },
         {
           "type": "annual",
           "start": "12-29",
@@ -1483,7 +1464,7 @@
           "reason": "年末年始休場"
         }
       ],
-      "price": "高校生以上510円、中学生以下310円、見学者200円。レンタルあり。",
+      "price": "高校生以上510円、中学生以下310円。小学生未満に同伴する保護者は200円。レンタルあり。",
       "reservation": "初回登録と利用説明が必要です。個人の事前予約は不要です。",
       "beginnerFriendly": true,
       "features": [
@@ -1498,8 +1479,8 @@
         "beginner-area"
       ],
       "rules": [
-        "ヘルメットは必須です。プロテクターを着用してください。",
-        "中学生以下は保護者の同意、小学生以下は保護者同伴が必要です。",
+        "ヘルメットは必須です。プロテクターもできるだけ着用してください。",
+        "中学生以下は保護者の同意署名が必要です。小学生は成年の保護者の付き添いが必要です。",
         "16歳未満は19:00までの利用です。"
       ],
       "access": {
@@ -1511,13 +1492,14 @@
         "address": "320-20 Hattadera-cho, Naka-ku, Sakai, Osaka",
         "scheduleNotes": [
           "Reception starts at 08:45. The park generally closes on the fourth Tuesday, or the third Tuesday when that Tuesday is a public holiday.",
-          "Year-end closures, events, maintenance, or weather may restrict use."
+          "Year-end closures, events, maintenance, or weather may restrict use.",
+          "The park closes on the first Saturday and Sunday of October for the Danjiri Festival."
         ],
-        "price": "JPY 510 for high-school students and adults, JPY 310 for junior-high students and younger, JPY 200 for spectators; rentals available.",
+        "price": "JPY 510 for high school students and older, JPY 310 for junior high school students and younger. Guardians accompanying preschool children pay JPY 200. Rental is available.",
         "reservation": "First-time registration and an orientation are required; individual advance reservations are not required.",
         "rules": [
-          "A helmet is mandatory; wear protective gear.",
-          "Junior-high students and younger need guardian consent, and elementary-school children need a guardian present.",
+          "Helmets are mandatory, and pads are strongly encouraged.",
+          "Junior high school students and younger need a signed guardian consent. Elementary-school children need an adult guardian.",
           "Users under 16 may use the park until 19:00."
         ],
         "accessNotes": "In Baraike Park; first-time users must attend the orientation at reception."
@@ -1538,7 +1520,7 @@
       "status": "verified",
       "confidence": "high",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
-      "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "dynamicVerifiedAt": "2027-01-01T21:00:00+09:00",
       "stableVerifiedAt": "2026-07-19T23:59:00+09:00"
     },
     {
@@ -1665,7 +1647,7 @@
         ],
         "accessNotes": "In Imaike Park."
       },
-      "sourceUrl": "https://www.city.kishiwada.osaka.jp/soshiki/132/kouen-ichiran.html",
+      "sourceUrl": "https://www.city.kishiwada.lg.jp/page/132-kouen-ichiran.html",
       "sourceType": "municipality_or_operator_official",
       "status": "verified",
       "confidence": "medium",
@@ -1828,13 +1810,13 @@
         {
           "day": "daily",
           "opens": "09:00",
-          "closes": "18:00"
+          "closes": "17:00"
         }
       ],
       "generalUseStatus": "regular",
-      "hoursBasis": "official",
+      "hoursBasis": "conservative",
       "scheduleNotes": [
-        "4月から10月は9:00から18:00、11月から3月は9:00から17:00です。",
+        "3月から10月は9:00から18:00、11月から2月は9:00から17:00です。",
         "12月29日から1月3日、警報、雨天、保守時は閉場します。"
       ],
       "closurePeriods": [
@@ -1860,7 +1842,8 @@
       "rules": [
         "スケートボード専用で、ヘルメット着用が必須です。",
         "見学者、ペット、自転車等は入場できません。",
-        "警報、雨天、保守時は利用できません。"
+        "警報、雨天、保守時は利用できません。",
+        "小学生以下は成人の保護責任者の同伴が必要です。"
       ],
       "access": {
         "parking": "施設駐車場あり",
@@ -1870,7 +1853,7 @@
         "name": "Soken Skate Park Habikino",
         "address": "1221-3 Nishiura, Habikino, Osaka",
         "scheduleNotes": [
-          "Hours are 09:00-18:00 from April through October and 09:00-17:00 from November through March.",
+          "Hours are 09:00-18:00 from March through October and 09:00-17:00 from November through February.",
           "The park closes from December 29 to January 3 and during warnings, rain, or maintenance."
         ],
         "price": "Free",
@@ -1878,7 +1861,8 @@
         "rules": [
           "This is a skateboard-only facility and helmets are mandatory.",
           "Spectators, pets, and bicycles are not allowed inside.",
-          "The park is unavailable during warnings, rain, or maintenance."
+          "The park is unavailable during warnings, rain, or maintenance.",
+          "Elementary-school children and younger need an accompanying responsible adult."
         ],
         "accessNotes": "Under the Minami-Hanna Expressway; facility parking is available."
       },
@@ -2130,15 +2114,16 @@
         {
           "day": "daily",
           "opens": "09:00",
-          "closes": "19:00"
+          "closes": "17:00"
         }
       ],
       "generalUseStatus": "limited",
-      "hoursBasis": "official",
+      "hoursBasis": "conservative",
       "availabilityNote": "5月20日から8月31日は19:00まで、それ以外は17:00までです。治水緑地のため、雨天・増水・施設管理で閉鎖する場合があります。",
       "scheduleNotes": [
         "令和6年4月からスケートボード場として利用できます。",
-        "年末年始は休場します。"
+        "年末年始は休場します。",
+        "5月20日から8月31日は19:00まで利用できます。"
       ],
       "closurePeriods": [
         {
@@ -2156,8 +2141,10 @@
         "flat-area"
       ],
       "rules": [
-        "スケートボード場の利用範囲を守ってください。",
-        "雨天・増水時は利用しないでください。"
+        "ヘルメットとプロテクター等の防具は必須です。",
+        "小学生以下は保護者の同伴が必要です。",
+        "BMXとセクションの持ち込みは禁止です。スケートボード場の外では滑走できません。",
+        "雨天・増水時は利用できません。"
       ],
       "access": {
         "parking": "福万寺町市民運動広場の案内を確認",
@@ -2169,13 +2156,16 @@
         "availabilityNote": "Hours are until 19:00 from May 20 through August 31 and until 17:00 otherwise. As a flood-control green space, rain, flooding, or management may cause closure.",
         "scheduleNotes": [
           "The area has been available as a skateboard facility since April 2024.",
-          "The area closes over the year-end and New Year period."
+          "The area closes over the year-end and New Year period.",
+          "Hours extend to 19:00 from May 20 through August 31."
         ],
         "price": "Free",
         "reservation": "No reservation is required; check flood-control green-space closure notices.",
         "rules": [
-          "Stay within the designated skateboard area.",
-          "Do not use the area during rain or flooding."
+          "Helmets and protective pads are mandatory.",
+          "Elementary-school children and younger need an accompanying guardian.",
+          "BMX bikes and bringing obstacles are prohibited. Skating outside the designated area is not allowed.",
+          "The area cannot be used in rain or high water."
         ],
         "accessNotes": "In the Onchigawa flood-control green space; check the civic sports ground access guidance."
       },
@@ -2221,8 +2211,8 @@
           "reason": "年末年始休場"
         }
       ],
-      "price": "大人400円、子ども200円。市外利用者は加算あり。",
-      "reservation": "利用登録と事前申し込みが必要です。",
+      "price": "大人（高校生以上）400円、子ども（5歳以上中学生以下）200円。市外の方は5割増。",
+      "reservation": "初回は利用登録が必要です（中学生以下は保護者の署名が必要）。利用料金は管理棟の窓口で支払います。",
       "beginnerFriendly": false,
       "features": [
         "outdoor",
@@ -2247,8 +2237,8 @@
           "Open 09:00-21:00 from January 4 through December 28.",
           "Apply at the facility desk or through the city's sports-facility information system."
         ],
-        "price": "JPY 400 for adults and JPY 200 for children; an additional fee applies to users from outside the city.",
-        "reservation": "Registration and advance application are required.",
+        "price": "JPY 400 for high school students and older and JPY 200 for children aged five through junior high school. Non-residents pay 50% more.",
+        "reservation": "First-time users must register (a guardian signature is needed for junior high school students and younger). Pay at the administration building counter.",
         "rules": [
           "Follow the facility permit conditions and posted rules.",
           "Be considerate of surrounding noise during evening use."
@@ -2325,7 +2315,21 @@
       "confidence": "medium",
       "verifiedAt": "2026-07-19T23:59:00+09:00",
       "dynamicVerifiedAt": "2026-07-19T23:59:00+09:00",
-      "stableVerifiedAt": "2026-07-19T23:59:00+09:00"
+      "stableVerifiedAt": "2026-07-19T23:59:00+09:00",
+      "closurePeriods": [
+        {
+          "type": "one_time",
+          "start": "2026-12-15",
+          "end": "2027-01-05",
+          "reason": "セクション設置工事のため閉鎖"
+        },
+        {
+          "type": "annual",
+          "start": "12-29",
+          "end": "01-03",
+          "reason": "公園の年末年始閉鎖"
+        }
+      ]
     },
     {
       "facilityId": "OSK-F024",

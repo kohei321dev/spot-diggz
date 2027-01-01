@@ -107,7 +107,7 @@ const survey = JSON.parse(await readFile(surveySource, "utf8")).facilities.map((
   hoursEstimated: false,
   use: "",
   notes: [...(f.closedDays ? [`休場: ${f.closedDays}`] : []), ...f.notices],
-  closures: [],
+  closures: f.closurePeriods,
   price: f.price ?? "",
   reservation: f.reservation ?? "",
   features: f.sections,

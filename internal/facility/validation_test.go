@@ -441,7 +441,7 @@ func TestProductionCatalogPreservesVerifiedFacilityFacts(t *testing.T) {
 		t.Fatal("runtime.Caller() could not resolve the test file")
 	}
 	catalogPath := filepath.Join(filepath.Dir(currentFile), "..", "..", "data", "facilities.json")
-	asOf := time.Date(2026, time.July, 21, 0, 0, 0, 0, time.FixedZone("JST", 9*60*60))
+	asOf := time.Date(2027, time.January, 2, 0, 0, 0, 0, time.FixedZone("JST", 9*60*60))
 	catalog, err := LoadCatalogFileAt(catalogPath, asOf)
 	if err != nil {
 		t.Fatalf("LoadCatalogFileAt() error = %v", err)
@@ -451,10 +451,8 @@ func TestProductionCatalogPreservesVerifiedFacilityFacts(t *testing.T) {
 	if err != nil {
 		t.Fatalf("Find(NAR-F001) error = %v", err)
 	}
-	for _, date := range []string{"2026-07-21", "2026-08-12"} {
-		if !hasOneTimeClosure(nara.ClosurePeriods, date) {
-			t.Errorf("NAR-F001 closurePeriods does not contain one_time closure for %s", date)
-		}
+	if !containsText(nara.ScheduleNotes, "休日の翌日") {
+		t.Errorf("NAR-F001 scheduleNotes = %q, want the day-after-holiday closure rule", nara.ScheduleNotes)
 	}
 
 	omiya, err := catalog.Find("WAK-F003")
@@ -476,15 +474,6 @@ func TestProductionCatalogPreservesVerifiedFacilityFacts(t *testing.T) {
 	if !containsText(okinosu.EnglishTranslation.ScheduleNotes, "outdoor rooftop") || !containsText(okinosu.EnglishTranslation.ScheduleNotes, "weather") {
 		t.Errorf("TKS-F001 English scheduleNotes = %q, want rooftop and weather guidance", okinosu.EnglishTranslation.ScheduleNotes)
 	}
-}
-
-func hasOneTimeClosure(periods []ClosurePeriod, date string) bool {
-	for _, period := range periods {
-		if period.Type == ClosurePeriodOneTime && period.Start == date && period.End == date {
-			return true
-		}
-	}
-	return false
 }
 
 func assertIncludesFeatures(t *testing.T, features []string, expected ...string) {
