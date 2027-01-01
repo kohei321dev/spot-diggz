@@ -65,4 +65,4 @@ release前の手動検証漏れ、browser/containerだけの回帰、catalog更�
 
 - [Continuous delivery](../operations/continuous-delivery.md)
 - [MVP runbook](../operations/mvp-runbook.md)
-- [Release process](../process/release.md)
+- [Release process](../../../process/release.md)

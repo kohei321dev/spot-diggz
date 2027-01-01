@@ -8,10 +8,10 @@
 
 | Path | Role | Current use |
 | --- | --- | --- |
-| [`api-client-contract-plan.md`](api-client-contract-plan.md) | #312のAPI契約・安全境界・後続実装の設計案 | 方針はDR-0019でAccepted。credential・非同期処理等の詳細案は未承認 |
-| [`market-demand-2026-07.md`](market-demand-2026-07.md) | 市場・需要調査snapshot | Product仮説の背景。現在性は再確認が必要 |
-| [`discovery/facility-catalog-2026-07-19.md`](discovery/facility-catalog-2026-07-19.md) | 公開catalog調査snapshot | 現catalogのprovenance補助 |
-| [`discovery/osaka-facility-candidates.md`](discovery/osaka-facility-candidates.md) | Issue #280前の候補 | 候補発見履歴のみ |
-| [`discovery/sprint-0-validation-plan.md`](discovery/sprint-0-validation-plan.md) | 初期検証計画 | Product metricsの背景。現Issueを優先 |
+| [`pulsedmap-ux-2026-12-14.md`](pulsedmap-ux-2026-12-14.md) | PulsedMap 地図系UIのUX調査・要件化メモ（画像つき） | 地図UI・投稿導線の参考。ログイン後領域は未確認 |
+| [`muse-facility-prompt.md`](muse-facility-prompt.md) | 施設情報を外部AIで下調べするためのプロンプトと取り込み手順 | 神戸市・奈良県・和歌山県・滋賀県の候補収集 |
+| [`muse-facility-prompt-nationwide.md`](muse-facility-prompt-nationwide.md) | 上記の47都道府県版。県ごとに保存し途中再開できる | 全国の候補収集 |
+
+旧方向（Bot/API 時代）の調査資料は[`../archive/2026-12-bot-api-era/research/`](../archive/2026-12-bot-api-era/README.md)へ移動した。
 
 Researchでは確認日、情報源、事実、推測、未検証事項を区別し、secret、個人情報、正確な現在地、raw provider responseを保存しません。

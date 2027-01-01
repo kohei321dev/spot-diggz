@@ -1,5 +1,7 @@
 # spot-diggz
 
+> 方向転換（2026-12-14）: Bot/API 中心の提供方針から Web UI 商用化へ舵を切った。旧方向の文書は[`docs/archive/2026-12-bot-api-era/`](docs/archive/2026-12-bot-api-era/README.md)へ移動済みであり、以下の記述は新方向の文書が揃うまでの旧記載である。
+
 スケボーをしたい人が、その日の目的や条件に合う行き先を決めるためのサービス。対象地域を限定せず、UIやSlack・Discordのbot・appなどから利用できるAPIとして、施設情報と推薦機能を提供できるように整備していきます。
 
 新MVPは **Slack/Discord → 自分のBotサーバー → SpotDiggz API** とし、独自Web UIは提供しません。APIホストはCloud Run。月額目安は全体でUSD 3、Google Cloudの予算アラートメールのみを使い、超過しても自動停止しません。条件送信後は「検索中」、完了後に結果またはエラーを返します。方針の正本は[API契約](docs/specifications/api-mvp.md)と[Cloud Run運用計画](docs/operations/cloud-run-plan.md)です。実装・公開・通知設定は未完了です。
@@ -26,7 +28,7 @@ APIと、Botから認証付き検索を呼ぶ[共通クライアント部品](do
 
 現在の実装は、Web UI、API、検証済み施設カタログ、決定論的な推薦を1つのGo applicationに含むモジュラーモノリスです。Slack・Discord adapterは内部の共通推薦serviceを呼び出しており、独立した各bot・appがHTTP APIを利用する構成への整備は今後の作業です。
 
-都道府県の許可値は日本の47都道府県の正式名称です。実catalogは大阪府、兵庫県、和歌山県、奈良県、徳島県の5府県、2026-07-19調査基準の31施設（大阪府24施設）のままで、全国データ収録や現在の鮮度を保証しません。[DR-0022](docs/decisions/0022-domestic-catalog-quality.md)で営業時間のknown・非該当・不明を分離し、根拠のあるstreetの非該当だけを検索対象にできます。不明な営業時間・日付別一般利用や未分類・期限超過は検索から除外します。更新は[カタログ保守手順](docs/guides/catalog-maintenance.md)に従います。
+都道府県の許可値は日本の47都道府県の正式名称です。実catalogは大阪府、兵庫県、和歌山県、奈良県、徳島県の5府県、2026-07-19調査基準の31施設（大阪府24施設）のままで、全国データ収録や現在の鮮度を保証しません。[DR-0022](docs/archive/2026-12-bot-api-era/decisions/0022-domestic-catalog-quality.md)で営業時間のknown・非該当・不明を分離し、根拠のあるstreetの非該当だけを検索対象にできます。不明な営業時間・日付別一般利用や未分類・期限超過は検索から除外します。更新は[カタログ保守手順](docs/guides/catalog-maintenance.md)に従います。
 
 private MVPでは、Web UIと`/api/*`をGitHub OAuthで`GITHUB_OWNER`に一致するownerだけへ制限する。Slack `/spotdiggz`は条件入力モーダルを開き、出発地・時間・交通手段・レベル・目的・気分から最大3件をephemeral responseで返す。候補は保存せず、「公式情報」と「ここに行く」の外部導線だけを表示する。SlackとDiscordはplatform署名と設定済みworkspace/guild/user IDを検証し、過去messageを参照・保存しない。
 
@@ -166,7 +168,7 @@ API modeのroute allowlistは[読み取りAPI](docs/specifications/read-api.md#r
 
 ## 次の作業
 
-通常CIはGo format/vet/race test/build、Go source/binary脆弱性検査、JSON/OpenAPI・文書検証、secret scan、PR dependency reviewを実行する。Docker・Playwright・成果物保存・週次scheduleは含めない。運用変更の理由は[DR-0017](docs/decisions/0017-minimal-development-ci.md)を参照する。
+通常CIはGo format/vet/race test/build、Go source/binary脆弱性検査、JSON/OpenAPI・文書検証、secret scan、PR dependency reviewを実行する。Docker・Playwright・成果物保存・週次scheduleは含めない。運用変更の理由は[DR-0017](docs/archive/2026-12-bot-api-era/decisions/0017-minimal-development-ci.md)を参照する。
 
 ownerはrelease前と定期保守で `make verify-catalog` を実行する。production catalogの再確認期限が7日以内に迫ると失敗するため、施設の `sourceUrl` を確認し、事実を再検証してから検証時刻と休場情報を更新する。固定の開発・E2E fixtureはこの鮮度判定に使用しない。E2Eとcontainer検証は[リリース手順](docs/process/release.md)で別途確認する。
 

@@ -1,6 +1,6 @@
 # SpotDiggz Release Process
 
-> 移行中: [DR-0019](../decisions/0019-api-client-boundary.md)で独立API・Slack/Discord・Cloud Run・独自Web UI不要を採用しました。本書のWeb/OAuth/Vercelに関する記載は移行前実装の参照であり、新構成の提供・設定済みを示しません。新方針は[API契約](../specifications/api-mvp.md)と[Cloud Run運用計画](../operations/cloud-run-plan.md)を参照し、旧設定手順を新環境へ流用しないでください。
+> 移行中: [DR-0019](../archive/2026-12-bot-api-era/decisions/0019-api-client-boundary.md)で独立API・Slack/Discord・Cloud Run・独自Web UI不要を採用しました。本書のWeb/OAuth/Vercelに関する記載は移行前実装の参照であり、新構成の提供・設定済みを示しません。新方針は[API契約](../specifications/api-mvp.md)と[Cloud Run運用計画](../operations/cloud-run-plan.md)を参照し、旧設定手順を新環境へ流用しないでください。
 
 - Status: Current
 - Operational details: [`../operations/continuous-delivery.md`](../operations/continuous-delivery.md)
@@ -15,7 +15,7 @@
 
 ### API modeのcatalog gate
 
-[DR-0022](../decisions/0022-domestic-catalog-quality.md)に従い、配備するcatalogに`go run ./cmd/catalogcheck -path data/facilities.json -require-searchable`を実行する。既存の全recordが既定168時間後も鮮度内である条件を維持し、同時点の検索掲載候補を1件以上要求する。#314では実catalogの再調査・分類を行っていないため、schema対応や通常CIを公開gateの完了証拠にしない。出典の確認を伴わない日時更新やfixture配備は禁止し、[catalog保守手順](../guides/catalog-maintenance.md)に従う。
+[DR-0022](../archive/2026-12-bot-api-era/decisions/0022-domestic-catalog-quality.md)に従い、配備するcatalogに`go run ./cmd/catalogcheck -path data/facilities.json -require-searchable`を実行する。既存の全recordが既定168時間後も鮮度内である条件を維持し、同時点の検索掲載候補を1件以上要求する。#314では実catalogの再調査・分類を行っていないため、schema対応や通常CIを公開gateの完了証拠にしない。出典の確認を伴わない日時更新やfixture配備は禁止し、[catalog保守手順](../guides/catalog-maintenance.md)に従う。
 
 APIの`/readyz`では認証構成・地点provider・現時点の掲載候補を確認する。freshだけで未分類/営業時間不明/日付確認必須のrecordは候補にならない。readinessは実Google疎通や168時間先の鮮度を保証しないので、公開前gateと認証済み検索smokeを別に実施する。
 
@@ -23,7 +23,7 @@ APIの`/readyz`では認証構成・地点provider・現時点の掲載候補を
 
 - Local: 開発、unit/component test、manual UI確認。
 - CI: deterministic Go test、format/vet/build、contract、docs、Go source/binary・secret・dependency scan。
-- Release前の手動検証: 本番catalog freshness、desktop/mobile E2E、container build・scan・smoke。通常CIはこれらの成功証拠を提供しない。詳細は[DR-0017](../decisions/0017-minimal-development-ci.md)と[Continuous delivery](../operations/continuous-delivery.md)を参照する。
+- Release前の手動検証: 本番catalog freshness、desktop/mobile E2E、container build・scan・smoke。通常CIはこれらの成功証拠を提供しない。詳細は[DR-0017](../archive/2026-12-bot-api-era/decisions/0017-minimal-development-ci.md)と[Continuous delivery](../operations/continuous-delivery.md)を参照する。
 - 一時検証環境: Cloud Runの外部連携・data migration等で必要な範囲を#318で決め、明示承認後に作成する。旧Vercel Previewを新構成の既定にしない。
 - Production: `main`反映後の正式環境。
 
