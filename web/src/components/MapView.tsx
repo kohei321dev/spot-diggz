@@ -1,7 +1,8 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import type { Position, Spot } from "@/data/spots";
+import type { Spot } from "@/data/spots";
+import type { Position } from "@/lib/geo";
 
 interface Props {
   spots: Spot[];

@@ -9,7 +9,9 @@
     "dev": "next dev",
     "prebuild": "npm run data",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test test/",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "leaflet": "1.9.4",
@@ -18,6 +20,7 @@
     "react-dom": "19.3.1"
   },
   "devDependencies": {
+    "@playwright/test": "1.60.0",
     "@types/leaflet": "1.9.12",
     "@types/node": "22.10.0",
     "@types/react": "19.0.0",
@@ -25,6 +28,6 @@
     "typescript": "5.7.2"
   },
   "engines": {
-    "node": ">=20.9"
+    "node": ">=22.18"
   }
 }

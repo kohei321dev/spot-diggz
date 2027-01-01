@@ -80,7 +80,8 @@ const spots = facilities
     rules: f.rules,
     parking: f.access?.parking ?? "",
     sourceUrl: f.sourceUrl,
-    checkedOn: f.dynamicVerifiedAt.slice(0, 10),
+    dynamicCheckedAt: f.dynamicVerifiedAt,
+    stableCheckedAt: f.stableVerifiedAt,
   }));
 
 await writeFile(output, `${JSON.stringify(spots, null, 2)}\n`);

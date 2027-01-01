@@ -380,6 +380,29 @@ button {
   font-size: 12px;
 }
 
+.notice.is-expired {
+  border-color: #ff4d4d;
+}
+
+.btn.wide {
+  width: 100%;
+}
+
+.inline {
+  display: flex;
+  gap: 8px;
+}
+
+.inline input {
+  flex: 1;
+  min-width: 0;
+}
+
+button:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
+
 .about {
   max-width: 640px;
   font-size: 14px;

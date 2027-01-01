@@ -28,12 +28,8 @@ export interface Spot {
   rules: string[];
   parking: string;
   sourceUrl: string;
-  checkedOn: string;
-}
-
-export interface Position {
-  lat: number;
-  lng: number;
+  dynamicCheckedAt: string;
+  stableCheckedAt: string;
 }
 
 export const spots: Spot[] = generated;
@@ -45,19 +41,6 @@ export const useLabel: Record<string, string> = {
   limited: "利用条件あり",
   schedule_check_required: "利用日の事前確認が必要",
 };
-
-/** 2点間の直線距離（km） */
-export function distanceKm(a: Position, b: Position): number {
-  const rad = Math.PI / 180;
-  const dLat = (b.lat - a.lat) * rad;
-  const dLng = (b.lng - a.lng) * rad;
-  const h =
-    Math.sin(dLat / 2) ** 2 +
-    Math.cos(a.lat * rad) * Math.cos(b.lat * rad) * Math.sin(dLng / 2) ** 2;
-  return 2 * 6371 * Math.asin(Math.sqrt(h));
-}
-
-export const formatKm = (km: number) => `直線 約${km < 10 ? km.toFixed(1) : Math.round(km)}km`;
 
 /** 今日以降に関係する休場だけを文章にする。毎年の休場は常に表示する。 */
 export function closureNotes(spot: Spot, today: string): string[] {

@@ -1,12 +1,23 @@
 "use client";
 
+import { useState } from "react";
 import type { Spot } from "@/data/spots";
 import { closureNotes, prefectures, useLabel } from "@/data/spots";
+import { freshness } from "@/lib/freshness";
+import type { Origin } from "@/lib/geo";
+import { searchPlace } from "@/lib/place";
+import type { PlaceResult } from "@/lib/place";
 import type { Filters, Session } from "./types";
 
 export function Scrim({ onClose, className = "" }: { onClose: () => void; className?: string }) {
   return <div className={`scrim ${className}`} onClick={onClose} aria-hidden />;
 }
+
+const freshnessNote = {
+  fresh: "行く前に公式サイトで最新情報を確認してください。",
+  stale: "営業時間や料金は確認から30日を過ぎています。変わっている可能性があるため、必ず公式サイトで確認してください。",
+  expired: "情報が古くなっています。営業しているかどうかも含めて、必ず公式サイトで確認してください。",
+};
 
 /* スポット詳細シート */
 export function SpotSheet({
@@ -25,6 +36,7 @@ export function SpotSheet({
   /** 募集機能の試作を有効にしたときだけ渡す */
   onPlan?: () => void;
 }) {
+  const state = freshness(spot.dynamicCheckedAt, spot.stableCheckedAt, new Date());
   const today = new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Tokyo" });
   const notes = [...closureNotes(spot, today), ...spot.notes];
   const route = `https://www.google.com/maps/dir/?api=1&destination=${spot.lat},${spot.lng}`;
@@ -43,8 +55,8 @@ export function SpotSheet({
           <span className={spot.use === "regular" ? "tag" : "tag hot"}>{useLabel[spot.use]}</span>
           {spot.beginnerOk && <span className="tag">初心者OK</span>}
         </p>
-        <p className="notice">
-          {spot.checkedOn.replaceAll("-", "/")} 時点の情報です。行く前に公式サイトで確認してください。
+        <p className={`notice is-${state}`}>
+          確認日 {spot.dynamicCheckedAt.slice(0, 10).replaceAll("-", "/")}。{freshnessNote[state]}
         </p>
         <p className="kv">
           時間 <b>{spot.hours}</b>
@@ -108,6 +120,120 @@ export function SpotSheet({
   );
 }
 
+/* 出発地シート */
+export function OriginSheet({
+  origin,
+  locating,
+  error,
+  onLocate,
+  onPick,
+  onClear,
+  onClose,
+}: {
+  origin: Origin | null;
+  locating: boolean;
+  /** 現在地を取得できなかった理由 */
+  error: string;
+  onLocate: () => void;
+  onPick: (origin: Origin) => void;
+  onClear: () => void;
+  onClose: () => void;
+}) {
+  const [query, setQuery] = useState("");
+  const [searching, setSearching] = useState(false);
+  const [result, setResult] = useState<PlaceResult | null>(null);
+
+  const search = async () => {
+    if (!query.trim() || searching) return;
+    setSearching(true);
+    setResult(null);
+    const next = await searchPlace(query);
+    setSearching(false);
+    if (next.kind === "found") onPick(next.origin);
+    else setResult(next);
+  };
+
+  return (
+    <>
+      <Scrim onClose={onClose} />
+      <div className="sheet" role="dialog" aria-label="出発地">
+        <div className="grip" />
+        <h2>どこから探す？</h2>
+        <p className="sub">
+          {origin ? `いまの出発地: ${origin.label}` : "出発地から近い順に並べ替えます"}
+        </p>
+        <button className="btn primary wide" onClick={onLocate} disabled={locating}>
+          {locating ? "現在地を取得中…" : "現在地を使う"}
+        </button>
+        {error && (
+          <p className="kv" role="alert">
+            {error}
+          </p>
+        )}
+        <form
+          className="field"
+          onSubmit={(e) => {
+            e.preventDefault();
+            void search();
+          }}
+        >
+          <label htmlFor="origin-place">地名・住所から探す</label>
+          <div className="inline">
+            <input
+              id="origin-place"
+              value={query}
+              maxLength={100}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setResult(null);
+              }}
+              placeholder="例：滋賀県大津市、難波"
+            />
+            <button className="mini-btn" type="submit" disabled={searching || !query.trim()}>
+              {searching ? "検索中…" : "検索"}
+            </button>
+          </div>
+          <p className="hint">入力した地名は国土地理院の住所検索に送信します。保存はしません。</p>
+        </form>
+        <div role="status">
+          {result?.kind === "none" && (
+            <p className="kv">
+              見つかりませんでした。駅名や施設名ではなく、市区町村名や町名で入力してください。
+            </p>
+          )}
+          {result?.kind === "error" && (
+            <p className="kv">
+              地名を検索できませんでした。時間をおいて試すか、現在地か都道府県の絞り込みを使ってください。
+            </p>
+          )}
+          {result?.kind === "choose" && (
+            <>
+              <p className="kv">出発地にする場所を選んでください</p>
+              <div className="hub-list">
+                {result.candidates.map((c) => (
+                  <button key={c.label} onClick={() => onPick(c)}>
+                    {c.label}
+                  </button>
+                ))}
+              </div>
+            </>
+          )}
+        </div>
+        <div className="btn-row">
+          {origin && (
+            <button className="btn ghost" onClick={onClear}>
+              出発地を解除
+            </button>
+          )}
+          <button className="btn ghost" onClick={onClose}>
+            閉じる
+          </button>
+        </div>
+      </div>
+    </>
+  );
+}
+
 /* フィルターシート */
 const distances = [5, 10, 20, 50];
 
@@ -149,7 +275,7 @@ export function FilterSheet({
           </div>
         </div>
         <div className="field">
-          <label>現在地からの直線距離</label>
+          <label>出発地からの直線距離</label>
           {located ? (
             <div className="chips">
               {[null, ...distances].map((d) => (
@@ -164,7 +290,7 @@ export function FilterSheet({
               ))}
             </div>
           ) : (
-            <p className="hint">「現在地」ボタンを押すと距離で絞り込めます</p>
+            <p className="hint">「出発地」を決めると距離で絞り込めます</p>
           )}
         </div>
         <label className="check-row">

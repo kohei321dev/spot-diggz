@@ -1,13 +1,23 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import { plans } from "@/data/preview";
-import { distanceKm, formatKm, spots } from "@/data/spots";
-import type { Position, Spot } from "@/data/spots";
+import { spots } from "@/data/spots";
+import type { Spot } from "@/data/spots";
+import { distanceKm, formatKm } from "@/lib/geo";
+import type { Origin } from "@/lib/geo";
+import { normalize } from "@/lib/text";
 import type { Filters, Session, Tab } from "@/components/types";
 import { defaultFilters } from "@/components/types";
-import { FilterSheet, HubSheet, LoginWall, PremiumSheet, SpotSheet } from "@/components/sheets";
+import {
+  FilterSheet,
+  HubSheet,
+  LoginWall,
+  OriginSheet,
+  PremiumSheet,
+  SpotSheet,
+} from "@/components/sheets";
 import { SessionForm, SpotForm } from "@/components/flows";
 
 const MapView = dynamic(() => import("@/components/MapView"), { ssr: false });
@@ -20,6 +30,7 @@ type Sheet =
   | null
   | "spot"
   | "filter"
+  | "origin"
   | "hub"
   | "session"
   | "spotForm"
@@ -32,9 +43,6 @@ const locationErrors: Record<number, string> = {
   3: "現在地の取得に時間がかかっています。もう一度お試しください",
 };
 
-// 全角・半角や大文字・小文字の違いを無視して検索する
-const normalize = (text: string) => text.normalize("NFKC").toLowerCase();
-
 export default function Home() {
   const [tab, setTab] = useState<Tab>("map");
   const [session, setSession] = useState<Session>("guest");
@@ -44,8 +52,9 @@ export default function Home() {
   const [filters, setFilters] = useState<Filters>(defaultFilters);
   const [applied, setApplied] = useState<Filters>(defaultFilters);
   const [favs, setFavs] = useState<string[]>([]);
-  const [position, setPosition] = useState<Position | null>(null);
+  const [origin, setOrigin] = useState<Origin | null>(null);
   const [locating, setLocating] = useState(false);
+  const [locationError, setLocationError] = useState("");
   const [message, setMessage] = useState("");
   const [joined, setJoined] = useState<string[]>([]);
   const [pending, setPending] = useState<"session" | "premium" | null>(null);
@@ -70,21 +79,27 @@ export default function Home() {
     }
   };
 
+  const pickOrigin = (next: Origin) => {
+    setOrigin(next);
+    setLocationError("");
+    setSheet((current) => (current === "origin" ? null : current));
+  };
+
   // 現在地は画面内の計算だけに使い、保存も送信もしない
   const locate = () => {
     if (!navigator.geolocation) {
-      setMessage(locationErrors[2]);
+      setLocationError(locationErrors[2]);
       return;
     }
     setLocating(true);
-    setMessage("");
+    setLocationError("");
     navigator.geolocation.getCurrentPosition(
       ({ coords }) => {
-        setPosition({ lat: coords.latitude, lng: coords.longitude });
+        pickOrigin({ label: "現在地", lat: coords.latitude, lng: coords.longitude });
         setLocating(false);
       },
       (error) => {
-        setMessage(locationErrors[error.code] ?? locationErrors[2]);
+        setLocationError(locationErrors[error.code] ?? locationErrors[2]);
         setLocating(false);
       },
       { timeout: 10_000, maximumAge: 60_000 }
@@ -94,25 +109,31 @@ export default function Home() {
   const favOnlyIds = applied.favOnly ? favs : null;
   const visible = useMemo(() => {
     const words = normalize(query).split(/\s+/).filter(Boolean);
-    const km = (s: Spot) => (position ? distanceKm(position, s) : 0);
+    const km = (s: Spot) => (origin ? distanceKm(origin, s) : 0);
     return spots
       .filter((s) => {
         const text = normalize(`${s.name} ${s.address} ${s.features.join(" ")}`);
         return (
           words.every((w) => text.includes(w)) &&
           (!applied.prefecture || s.prefecture === applied.prefecture) &&
-          (!position || !applied.distanceKm || km(s) <= applied.distanceKm) &&
+          (!origin || !applied.distanceKm || km(s) <= applied.distanceKm) &&
           (!applied.indoorOnly || s.indoor) &&
           (!applied.beginnerOk || s.beginnerOk) &&
           (!favOnlyIds || favOnlyIds.includes(s.id))
         );
       })
       .sort((a, b) => km(a) - km(b));
-  }, [query, applied, favOnlyIds, position]);
+  }, [query, applied, favOnlyIds, origin]);
+
+  // 並びが変わったら先頭を見せる。ブラウザは直前に見ていたカードの位置を保とうとする
+  const railRef = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    railRef.current?.scrollTo({ left: 0, top: 0, behavior: "instant" });
+  }, [visible]);
 
   const spot = spots.find((s) => s.id === spotId) ?? null;
   const filterOn = JSON.stringify(applied) !== JSON.stringify(defaultFilters);
-  const distanceOf = (s: Spot) => (position ? formatKm(distanceKm(position, s)) : null);
+  const distanceOf = (s: Spot) => (origin ? formatKm(distanceKm(origin, s)) : null);
 
   const resetFilters = () => {
     setFilters(defaultFilters);
@@ -153,7 +174,7 @@ export default function Home() {
       <div className="view">
         {tab === "map" && (
           <>
-            <MapView spots={visible} activeId={spotId} position={position} onSelect={openSpot} />
+            <MapView spots={visible} activeId={spotId} position={origin} onSelect={openSpot} />
             <div className="panel">
               <div className="map-tools">
                 <input
@@ -188,19 +209,18 @@ export default function Home() {
                     スポット {visible.length}件
                   </p>
                   <p className="rail-sub">
-                    {position ? "現在地から近い順" : "公式情報をもとに掲載"}
+                    {origin ? `${origin.label}から近い順` : "公式情報をもとに掲載"}
                     <span className="swipe-hint"> · 左右にスワイプ</span>
                   </p>
                 </div>
                 <button
-                  className={position ? "tool-btn on" : "tool-btn"}
-                  onClick={locate}
-                  disabled={locating}
+                  className={origin ? "tool-btn on" : "tool-btn"}
+                  onClick={() => setSheet("origin")}
                 >
-                  {locating ? "取得中…" : "現在地"}
+                  出発地
                 </button>
               </div>
-              <div className="rail">
+              <div className="rail" ref={railRef}>
                 {visible.map((s) => (
                   <button
                     key={s.id}
@@ -211,7 +231,7 @@ export default function Home() {
                     <p className="meta">
                       {s.prefecture}
                       {s.municipality}
-                      {position && ` · ${distanceOf(s)}`}
+                      {origin && ` · ${distanceOf(s)}`}
                     </p>
                     <p className="now">{s.price}</p>
                   </button>
@@ -291,7 +311,7 @@ export default function Home() {
                   <p className="meta">
                     {s.prefecture}
                     {s.municipality}
-                    {position && ` · ${distanceOf(s)}`}
+                    {origin && ` · ${distanceOf(s)}`}
                   </p>
                   <div className="row">
                     <button className="mini-btn" onClick={() => toggleFav(s.id)}>
@@ -324,7 +344,7 @@ export default function Home() {
                 営業時間、料金、ルールは変わることがあります。各施設の確認日を見たうえで、行く前に公式サイトで確認してください。
               </p>
               <p>
-                現在地は距離の計算にだけ使い、保存しません。お気に入りはこの端末のブラウザにだけ保存します。地図の画像は
+                現在地は距離の計算にだけ使い、送信も保存もしません。出発地に入力した地名は、場所を調べるために国土地理院の住所検索へ送信します。お気に入りはこの端末のブラウザにだけ保存します。地図の画像は
                 OpenStreetMap から読み込みます。
               </p>
             </div>
@@ -368,10 +388,26 @@ export default function Home() {
             onPlan={preview ? startSession : undefined}
           />
         )}
+        {sheet === "origin" && (
+          <OriginSheet
+            origin={origin}
+            locating={locating}
+            error={locationError}
+            onLocate={locate}
+            onPick={pickOrigin}
+            onClear={() => {
+              setOrigin(null);
+              // 出発地がないと距離で絞れないため、条件も一緒に外す
+              setApplied((f) => ({ ...f, distanceKm: null }));
+              setSheet(null);
+            }}
+            onClose={() => setSheet(null)}
+          />
+        )}
         {sheet === "filter" && (
           <FilterSheet
             value={filters}
-            located={position !== null}
+            located={origin !== null}
             onChange={setFilters}
             onApply={() => {
               setApplied(filters);
