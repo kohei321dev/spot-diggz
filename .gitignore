@@ -22,3 +22,5 @@ var/
 .env*.local
 .env*
 !.env.example
+*.tfvars
+*.tfplan

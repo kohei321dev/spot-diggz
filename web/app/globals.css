@@ -420,6 +420,57 @@ a.menu-row {
   color: inherit;
 }
 
+.account {
+  max-width: 640px;
+  margin-top: 16px;
+}
+
+.account h2 {
+  font-size: 16px;
+}
+
+.account .sub {
+  overflow-wrap: anywhere;
+}
+
+.account .sub a,
+.legal a {
+  color: inherit;
+}
+
+.legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.legal a {
+  padding: 10px 0;
+}
+
+.doc {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 24px 20px 64px;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.doc h1 {
+  font-size: 22px;
+}
+
+.doc h2 {
+  margin-top: 28px;
+  font-size: 17px;
+}
+
+.doc a {
+  color: inherit;
+}
+
 .about {
   max-width: 640px;
   font-size: 14px;
@@ -860,6 +911,8 @@ a.menu-row {
   .page > .sub,
   .page > .empty,
   .page > .about,
+  .page > .account,
+  .page > .legal,
   .page > .btn-row {
     grid-column: 1 / -1;
     margin: 0;

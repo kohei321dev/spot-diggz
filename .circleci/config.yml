@@ -1,0 +1,106 @@
+version: 2.1
+
+# main への変更は、検査がすべて通ると Firebase Hosting へ自動で公開する。
+# 手順と戻し方は docs/operations/README.md を参照。
+
+executors:
+  node:
+    docker:
+      - image: cimg/node:24.18.0
+  go:
+    docker:
+      - image: cimg/go:1.25.13
+  terraform:
+    docker:
+      - image: hashicorp/terraform:1.17.3
+
+commands:
+  install-web:
+    steps:
+      - restore_cache:
+          keys:
+            - npm-v1-{{ checksum "web/package-lock.json" }}
+      - run:
+          name: Install dependencies
+          working_directory: web
+          command: npm ci --ignore-scripts
+      - save_cache:
+          key: npm-v1-{{ checksum "web/package-lock.json" }}
+          paths:
+            - ~/.npm
+
+jobs:
+  go:
+    executor: go
+    steps:
+      - checkout
+      - run: test -z "$(gofmt -l cmd internal)"
+      - run: go vet ./cmd/... ./internal/...
+      - run: go test -race ./cmd/... ./internal/...
+
+  web:
+    executor: node
+    steps:
+      - checkout
+      - run: node scripts/check-docs-links.mjs
+      - install-web
+      - run:
+          name: Test
+          working_directory: web
+          command: npm test
+      - run:
+          name: Build
+          working_directory: web
+          command: npm run build
+
+  infra:
+    executor: terraform
+    steps:
+      - checkout
+      - run: terraform -chdir=infra fmt -check
+      - run: terraform -chdir=infra init -backend=false -input=false -lockfile=readonly
+      - run: terraform -chdir=infra validate
+
+  deploy:
+    executor: node
+    environment:
+      FIREBASE_TOOLS_VERSION: 16.0.1
+    steps:
+      - checkout
+      - run:
+          name: Check settings
+          command: |
+            : "${GCP_WORKLOAD_IDENTITY_PROVIDER:?}" "${GCP_DEPLOY_SERVICE_ACCOUNT:?}"
+            : "${NEXT_PUBLIC_FIREBASE_API_KEY:?}" "${NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN:?}"
+            : "${NEXT_PUBLIC_FIREBASE_PROJECT_ID:?}" "${NEXT_PUBLIC_FIREBASE_APP_ID:?}"
+      - install-web
+      - run:
+          name: Build
+          working_directory: web
+          command: npm run build
+      - run:
+          name: Install Firebase CLI
+          command: npm install --prefix /tmp/firebase --ignore-scripts --no-audit --no-fund "firebase-tools@${FIREBASE_TOOLS_VERSION}"
+      - run:
+          name: Deploy to Firebase Hosting
+          working_directory: web
+          command: |
+            export GOOGLE_APPLICATION_CREDENTIALS=/tmp/gcp-credentials.json
+            node ../scripts/write-gcp-credentials.mjs /tmp/circleci-oidc-token "$GOOGLE_APPLICATION_CREDENTIALS"
+            /tmp/firebase/node_modules/.bin/firebase deploy --only hosting --non-interactive \
+              --project "$NEXT_PUBLIC_FIREBASE_PROJECT_ID" \
+              --message "${CIRCLE_SHA1:0:7}"
+
+workflows:
+  verify-and-deploy:
+    jobs:
+      - go
+      - web
+      - infra
+      - deploy:
+          context: spot-diggz-production
+          serial-group: << pipeline.project.slug >>/deploy
+          requires: [go, web, infra]
+          filters:
+            branches:
+              only: main

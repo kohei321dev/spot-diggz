@@ -7,7 +7,7 @@
 - Related Pull Requests: なし
 - Affected Docs: README.md、docs/
 - Supersedes: DR-0001〜DR-0024。このうち施設データの方針は[施設データの仕様](../specifications/facility-data.md)へ引き継ぐ
-- Superseded By: None
+- Superseded By: [DR-0026](0026-firebase-terraform-circleci.md)（SSO ログインの時期だけ）
 
 ## Context
 

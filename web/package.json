@@ -9,11 +9,12 @@
     "dev": "next dev",
     "prebuild": "npm run data",
     "build": "next build",
-    "start": "next start",
+    "start": "node scripts/serve.mjs",
     "test": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test \"test/*.test.mjs\"",
     "test:e2e": "playwright test"
   },
   "dependencies": {
+    "firebase": "13.5.1",
     "leaflet": "1.9.4",
     "next": "16.5.1",
     "react": "19.3.1",
