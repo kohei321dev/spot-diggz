@@ -25,7 +25,7 @@ export default defineConfig({
     { name: "desktop", use: { viewport: { width: 1440, height: 900 } } },
   ],
   webServer: {
-    command: `npx --no-install next start -H 127.0.0.1 -p ${port}`,
+    command: `node scripts/serve.mjs ${port}`,
     url: `http://127.0.0.1:${port}`,
     reuseExistingServer: false,
   },

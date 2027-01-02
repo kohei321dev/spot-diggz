@@ -1,14 +1,17 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { plans } from "@/data/preview";
 import { spots } from "@/data/spots";
 import type { Spot } from "@/data/spots";
+import { accountEnabled } from "@/lib/auth";
 import { contactUrl, newSpotUrl } from "@/lib/contact";
 import { distanceKm, formatKm } from "@/lib/geo";
 import type { Origin } from "@/lib/geo";
 import { normalize } from "@/lib/text";
+import { AccountPanel } from "@/components/AccountPanel";
 import type { Filters, Session, Tab } from "@/components/types";
 import { defaultFilters } from "@/components/types";
 import {
@@ -359,6 +362,11 @@ export default function Home() {
             <a className="menu-row" href={contactUrl} target="_blank" rel="noopener noreferrer">
               質問・不具合・お問い合わせ
             </a>
+            {accountEnabled && <AccountPanel />}
+            <p className="legal">
+              <Link href="/terms">利用規約</Link>
+              <Link href="/privacy">プライバシーポリシー</Link>
+            </p>
             {preview && (
               <>
                 <p className="sub">以下は未実装の試作です</p>
