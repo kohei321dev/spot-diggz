@@ -27,6 +27,7 @@ http://localhost:3000 を開く。使える機能とテストは [web/README.md]
 | `internal/facility/` | 施設データの形式と鮮度の検査（Go） |
 | `cmd/catalogcheck/` | 施設情報の確認期限を調べる |
 | `cmd/skateparksync/` | 調査結果の形式を検査し、手元の一覧にまとめる |
+| `infra/` | Google Cloud と CircleCI の連携の設定（Terraform） |
 | `docs/` | [文書の一覧](docs/README.md) |
 
 ## よく使うコマンド
@@ -39,4 +40,4 @@ make verify-docs      # 文書のリンク切れ
 
 ## 今後の拡張
 
-SSO ログイン、月額課金、日付を指定したイベント登録を予定している。いずれも未実装で、画面の試作だけがある。
+月額100円の会員向けに、イベントとスポットの登録機能を予定している（[#328](https://github.com/kohei321dev/spot-diggz/issues/328)）。未実装で、画面の試作だけがある。

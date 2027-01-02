@@ -11,7 +11,7 @@
 | [技術判断の参考資料](process/engineering-principles-and-sources.md) | 設計で参照する原則と出典 |
 | [調査資料](research/README.md) | Muse 用プロンプト、地図 UI の調査 |
 
-公開先が決まっていないため、運用手順はまだない。[#324](https://github.com/kohei321dev/spot-diggz/issues/324) で作る。
+公開の準備、公開、戻し方は[運用](operations/README.md)にまとめている。
 
 Slack/Discord Bot と独立 API の時代の文書は、現在の構成と合わないため削除した。必要なときは Git の履歴で確認する。
 
